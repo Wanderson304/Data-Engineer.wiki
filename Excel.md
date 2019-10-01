@@ -35,6 +35,9 @@
 
 [Curso Intermediário](https://www.youtube.com/watch?v=RTVxBAqtLe4&list=PLFrOHFfTBQXj3w60j-skl6VXZMmWN41xA) <br>
 
+**Formulas e Funções**<br>
+
+[Curso Fórmulas e Funções](https://www.youtube.com/watch?v=au3JnEpcdRk&list=PL6qGoGo_993-fiyeH1wGV0kNsZWmUHBNR) <br>
 
 **Funções importantes**
 
