@@ -55,5 +55,9 @@
 [Projeto - Controle de Estoque](https://www.youtube.com/watch?v=Hc59LKtRhtg&list=PLzvC9cY3K2t1CkQLtWc8c_JKvK7hNttbu) <br>
 [projeto - Agenda Telefonica](https://www.youtube.com/watch?v=KtsICyuVoYA&list=PLzvC9cY3K2t1EUHTMT0vcU56scI0XWeqH) <br>
 
+**Call Center**
+
+[Curso Planejamento Call Center](https://www.youtube.com/watch?v=pJ233B2_iHM&list=PLzEHVlj-ADZApD7OuDCMTsLob8X2OVjay) <br>
+
 
 
