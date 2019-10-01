@@ -7,6 +7,7 @@
 [Guia do Excel](https://www.youtube.com/channel/UCX4CzvDT2l_eV_feywEM0AA) <br>
 [Karine Lago](https://www.youtube.com/channel/UCsx_ZsgsX6BIFueejCDBLkg) <br>
 [Hashtag Treinamentos](https://www.youtube.com/channel/UCw0leRmeaX7R_9BDd3TvCzg) <br>
+[nINJA DO eXCEL](https://www.youtube.com/user/ninjadoexcel/playlists) <br>
 
 **Cursos de Dash**
 
