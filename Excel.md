@@ -16,6 +16,7 @@
 [Mini-curso de Dashboard Parte 1](https://www.youtube.com/watch?v=tnep48b_v0g&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=10) <br>
 [Mini-curso de Dashboard Parte 2](https://www.youtube.com/watch?v=33TGHx9AttY&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=15) <br>
 [Mini-curso de Dashboard Parte 3](https://www.youtube.com/watch?v=5HReTIdgI4Q&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=17) <br>
+[Gráfico e Dashboard](https://www.youtube.com/watch?v=km9ZMIrdruM&list=PL6qGoGo_993-h9caRuT7qJnFbL_klzH1a) <br>
 [Mini-curso de Dashboard com Segmentação de Dados](https://www.youtube.com/watch?v=VEWpUpNG0zg&t=38s) <br>
 [DASHBOARD no Excel com Tabela Dinâmica e Segmentação de Dados](https://www.youtube.com/watch?v=p2SkztHD7KU) <br>
 [Gráficos e Tabela Dinamicas](https://www.youtube.com/watch?v=ktbbUxbj4i0&list=PLV-9aagMq_krAGwFVokKTfghIiA6FzHDh) <br>
