@@ -8,6 +8,8 @@
 [Karine Lago](https://www.youtube.com/channel/UCsx_ZsgsX6BIFueejCDBLkg) <br>
 [Hashtag Treinamentos](https://www.youtube.com/channel/UCw0leRmeaX7R_9BDd3TvCzg) <br>
 [nINJA DO eXCEL](https://www.youtube.com/user/ninjadoexcel/playlists) <br>
+[Deepak EduWorld](https://www.youtube.com/channel/UCTS6MKBP4KA7V4FQI-j9_nQ) - Internacional <br>
+[Leandro Alves](https://www.youtube.com/user/GuruDoExcel/playlists) <br>
 
 **Cursos de Dash**
 
@@ -17,6 +19,9 @@
 [Mini-curso de Dashboard com Segmentação de Dados](https://www.youtube.com/watch?v=VEWpUpNG0zg&t=38s) <br>
 [DASHBOARD no Excel com Tabela Dinâmica e Segmentação de Dados](https://www.youtube.com/watch?v=p2SkztHD7KU) <br>
 [Gráficos e Tabela Dinamicas](https://www.youtube.com/watch?v=ktbbUxbj4i0&list=PLV-9aagMq_krAGwFVokKTfghIiA6FzHDh) <br>
+[Caixa de combinação](https://www.youtube.com/watch?v=YNaz7SW09O4) <br>
+[Criando Gráfico com caixa de combinação](https://www.youtube.com/watch?v=KsdjdJn9a6w) <br>
+
 
 
 **Self-Service BI no Excel**
@@ -32,7 +37,8 @@
 
 **Funções importantes**
 
-[PROCH, PROCHV, INDICE E CORRESP](https://www.youtube.com/watch?v=OLv5vZ_4n1Q&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=6)
+[PROCH, PROCHV, INDICE E CORRESP](https://www.youtube.com/watch?v=OLv5vZ_4n1Q&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=6) <br>
+[Caixa de combinação e PROCV](https://www.youtube.com/watch?v=hPtxrLfyysI) <br>
 
 **VBA**
 
