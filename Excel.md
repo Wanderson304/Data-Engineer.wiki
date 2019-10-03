@@ -22,6 +22,7 @@
 [Gráficos e Tabela Dinamicas](https://www.youtube.com/watch?v=ktbbUxbj4i0&list=PLV-9aagMq_krAGwFVokKTfghIiA6FzHDh) <br>
 [Caixa de combinação](https://www.youtube.com/watch?v=YNaz7SW09O4) <br>
 [Criando Gráfico com caixa de combinação](https://www.youtube.com/watch?v=KsdjdJn9a6w) <br>
+[Curso de Excel Construindo Dashboards Profissionais](https://www.udemy.com/course/curso-de-excel-construindo-dashboards/) <br>
 
 
 
