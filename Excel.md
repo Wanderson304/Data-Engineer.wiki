@@ -35,6 +35,7 @@
 **Tabelas Dinâmicas**
 
 [Curso Intermediário](https://www.youtube.com/watch?v=RTVxBAqtLe4&list=PLFrOHFfTBQXj3w60j-skl6VXZMmWN41xA) <br>
+[Por quê a Segmentação de dados nem sempre é a melhor opção](https://www.youtube.com/watch?v=-aKWqCexs0A&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&pbjreload=10) <br>
 
 **Formulas e Funções**<br>
 
