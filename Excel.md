@@ -10,7 +10,7 @@
 [nINJA DO eXCEL](https://www.youtube.com/user/ninjadoexcel/playlists) <br>
 [Deepak EduWorld](https://www.youtube.com/channel/UCTS6MKBP4KA7V4FQI-j9_nQ) - Internacional <br>
 [Leandro Alves](https://www.youtube.com/user/GuruDoExcel/playlists) <br>
-[Karen Abecia](https://www.youtube.com/channel/UC32sdzk729lRo16PutQhZ4g)<br>
+[Karen Abecia](https://www.youtube.com/channel/UC32sdzk729lRo16PutQhZ4g) - Dashboard<br>
 
 **Cursos de Dash**
 
