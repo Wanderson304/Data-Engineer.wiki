@@ -30,7 +30,9 @@
 [GRÁFICO QUE MUDA DE COR AUTOMATICAMENTE PASSO A PASSO](https://www.youtube.com/watch?v=FA_D8WQ7xik&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=27) <br>
 [Aula - Dashboard com letreiro digital - com Karen Abecia e Luis Gustavo](https://www.youtube.com/watch?v=n25jy7EolrE&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=31) <br>
 
+**Modelos de Dash**
 
+[Modelos 1](https://www.guiadoexcel.com.br/dashboard-de-vendas-excel/) <br>
 
 
 
