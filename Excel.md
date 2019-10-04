@@ -10,6 +10,7 @@
 [nINJA DO eXCEL](https://www.youtube.com/user/ninjadoexcel/playlists) <br>
 [Deepak EduWorld](https://www.youtube.com/channel/UCTS6MKBP4KA7V4FQI-j9_nQ) - Internacional <br>
 [Leandro Alves](https://www.youtube.com/user/GuruDoExcel/playlists) <br>
+[Karen Abecia](https://www.youtube.com/channel/UC32sdzk729lRo16PutQhZ4g)<br>
 
 **Cursos de Dash**
 
@@ -23,6 +24,13 @@
 [Caixa de combinação](https://www.youtube.com/watch?v=YNaz7SW09O4) <br>
 [Criando Gráfico com caixa de combinação](https://www.youtube.com/watch?v=KsdjdJn9a6w) <br>
 [Curso de Excel Construindo Dashboards Profissionais](https://www.udemy.com/course/curso-de-excel-construindo-dashboards/) <br>
+[Gráficos Gerenciais no Excel - com Fabio Baldini](https://www.youtube.com/watch?v=mOQSksE43z0&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=4) <br>
+[Dashboards no Excel: Esqueça os Gráficos de Pizza!](https://www.youtube.com/watch?v=vtycHnG5fsY&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=9)<br>
+[CRIE UM DASHBOARD DE VENDAS NO EXCEL PASSO A PASSO](https://www.youtube.com/watch?v=r9jtrngc4wE&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=17)<br>
+[GRÁFICO QUE MUDA DE COR AUTOMATICAMENTE PASSO A PASSO](https://www.youtube.com/watch?v=FA_D8WQ7xik&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=27) <br>
+[Aula - Dashboard com letreiro digital - com Karen Abecia e Luis Gustavo](https://www.youtube.com/watch?v=n25jy7EolrE&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=31) <br>
+
+
 
 
 
@@ -36,6 +44,8 @@
 
 [Curso Intermediário](https://www.youtube.com/watch?v=RTVxBAqtLe4&list=PLFrOHFfTBQXj3w60j-skl6VXZMmWN41xA) <br>
 [Por quê a Segmentação de dados nem sempre é a melhor opção](https://www.youtube.com/watch?v=-aKWqCexs0A&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&pbjreload=10) <br>
+[O que nunca te contaram sobre tabela dinâmica no Excel Parte 1](https://www.youtube.com/watch?v=gpZ2c19tvxM&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=2) <br>
+[O que nunca te contaram sobre tabela dinâmica no Excel Parte 2](https://www.youtube.com/watch?v=n2KNxOeGNdg&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=3) <br>
 
 **Formulas e Funções**<br>
 
