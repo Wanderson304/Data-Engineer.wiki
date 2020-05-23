@@ -10,3 +10,7 @@
 6 - [Data Quality & Profiling with ETL Pentaho DI & DataCleaner](https://www.udemy.com/course/data-quality-data-profiling-with-pentaho-di-datacleaner/) <br>
 
 
+**Outros**
+
+[Pentaho Data Integration (PDI): Muito mais que ETL!](https://www.youtube.com/watch?v=M1g2MSYPybk) <br>
+[Curso completo Pentaho - Espanhol](https://www.youtube.com/watch?v=o7If1a-gkyI&list=PLPgjON4ZM0JBdxxDUAfCS84X79e_2CLNQ) <br>
