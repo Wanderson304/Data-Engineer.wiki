@@ -2,7 +2,9 @@
 
 **Cursos**
 
-1 - [BI com Pentaho](https://www.youtube.com/watch?v=Y4xdD2BUTEk&list=PLG_hvke1jYoQ1YFB4x3QKg0I0Qbk9--QD) - Aula 01 - OK <br>
+1.0 - [Treinamento ETL - Pentaho](https://www.youtube.com/watch?v=GxqOuZjwTkU&list=PLFVsvpCNEKjfhUIO_emVDN3e9_x8p77up) <br>
+1.1 - [Curso de Integração de dados com Pentaho #1 - Revendo os conceitos](https://www.youtube.com/watch?v=9jtbygz9oyU&list=PLFVsvpCNEKjcHKLzep19KVPsUB_nUZcKt) <br>
+
 2 - [Pentaho Data Integration - ETL Essencial ](https://www.udemy.com/course/curso-pentaho-data-integration-pdi-kettle-bi-etl-essencial/) <br>
 3 - [Desenvolvendo Processos de ETL com Pentaho Data Integration (ETL1000) ](https://ead.openin.com.br/curso/etl1000-desenvolvendo-processos-de-etl-com-pdi/) <br>
 4 - [Desenvolvendo processos avançados de ETL com PDI (etl2000) ](https://ead.openin.com.br/curso/etl2000-desenvolvendo-processos-avancados-de-etl-com-pdi/) <br>
