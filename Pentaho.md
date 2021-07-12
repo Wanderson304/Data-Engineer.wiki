@@ -1,10 +1,12 @@
 **ETL**
 
-**Cursos**
+**Cursos Modelagem**
 
 1 - [ Arte da MODELAGEM DADOS em DW e SQL PARA INICIANTES](https://www.udemy.com/course/-modelagem-dados-em-dw-e-curso-sql-para-iniciantes/) - OK<br>
 2 - [Modelagem de Dados para DW - A Referência Definitiva](https://www.udemy.com/course/modelagem-de-dados-para-dw-a-referencia-definitiva/) <br>
 3 - [Desenhando Modelos Dimensionais para Data Warehouses (DIM1000)](https://ead.openin.com.br/curso/dim1000-desenhando-modelos-de-dados-dimensionais-para-data-warehouses/) <br>
+
+**Cursos ETL**
 
 0.0 - [INSTALANDO E CONFIGURANDO PENTAHO BA SERVER E O PDI | DO DOWNLOAD A EXECUÇÃO](https://www.youtube.com/watch?v=f9jXIb0nHyo) - OK <br>
 1.0 - [Treinamento ETL - Pentaho](https://www.youtube.com/watch?v=GxqOuZjwTkU&list=PLFVsvpCNEKjfhUIO_emVDN3e9_x8p77up) - Aula 05 - OK (Faça a Aula 4)<br>
