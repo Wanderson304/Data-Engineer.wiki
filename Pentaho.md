@@ -9,7 +9,7 @@
 **Cursos ETL**
 
 0.0 - [INSTALANDO E CONFIGURANDO PENTAHO BA SERVER E O PDI | DO DOWNLOAD A EXECUÇÃO](https://www.youtube.com/watch?v=f9jXIb0nHyo) - OK <br>
-1.0 - [Treinamento ETL - Pentaho](https://www.youtube.com/watch?v=GxqOuZjwTkU&list=PLFVsvpCNEKjfhUIO_emVDN3e9_x8p77up) - Aula 05 - OK (Faça a Aula 4)<br>
+1.0 - [Treinamento ETL - Pentaho](https://www.youtube.com/watch?v=GxqOuZjwTkU&list=PLFVsvpCNEKjfhUIO_emVDN3e9_x8p77up) - Aula 05 - OK <br>
 1.1 - [Curso de Integração de dados com Pentaho #1 - Revendo os conceitos](https://www.youtube.com/watch?v=9jtbygz9oyU&list=PLFVsvpCNEKjcHKLzep19KVPsUB_nUZcKt) <br>
 
 2 - [Pentaho Data Integration - ETL Essencial ](https://www.udemy.com/course/curso-pentaho-data-integration-pdi-kettle-bi-etl-essencial/) <br>
