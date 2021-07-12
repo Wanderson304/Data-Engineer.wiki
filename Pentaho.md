@@ -24,3 +24,4 @@
 [INSTALANDO E CONFIGURANDO PENTAHO BA SERVER E O PDI | DO DOWNLOAD A EXECUÇÃO](https://www.youtube.com/watch?v=f9jXIb0nHyo) <br>
 [Pentaho Data Integration (PDI): Muito mais que ETL!](https://www.youtube.com/watch?v=M1g2MSYPybk) <br>
 [Curso completo Pentaho - Espanhol](https://www.youtube.com/watch?v=o7If1a-gkyI&list=PLPgjON4ZM0JBdxxDUAfCS84X79e_2CLNQ) <br>
+[Como criar uma arquitetura de BI utilizando o Pentaho](https://www.youtube.com/watch?v=emf8tpGypMo) <br>
