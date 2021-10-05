@@ -25,3 +25,10 @@
 [Pentaho Data Integration (PDI): Muito mais que ETL!](https://www.youtube.com/watch?v=M1g2MSYPybk) <br>
 [Curso completo Pentaho - Espanhol](https://www.youtube.com/watch?v=o7If1a-gkyI&list=PLPgjON4ZM0JBdxxDUAfCS84X79e_2CLNQ) <br>
 [Como criar uma arquitetura de BI utilizando o Pentaho](https://www.youtube.com/watch?v=emf8tpGypMo) <br>
+
+**Apache Airflow**
+
+[Apache Airflow na Prática: Do ZERO ao DEPLOY, com Python!](https://www.udemy.com/course/apache-airflow-bootcamp/) <br>
+[Apache Airflow on AWS EKS: The Hands-On Guide](https://www.udemy.com/course/apache-airflow-on-aws-eks-the-hands-on-guide/) <br>
+[Apache Airflow: The Operators Guide](https://www.udemy.com/course/apache-airflow-the-operators-guide/) <br>
+[Apache Airflow 2.0 using Docker, Docker Swarm](https://www.udemy.com/course/apache-airflow-using-docker-docker-swarm/) <br>
