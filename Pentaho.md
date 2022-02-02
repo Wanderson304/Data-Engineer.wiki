@@ -26,6 +26,11 @@
 [Curso completo Pentaho - Espanhol](https://www.youtube.com/watch?v=o7If1a-gkyI&list=PLPgjON4ZM0JBdxxDUAfCS84X79e_2CLNQ) <br>
 [Como criar uma arquitetura de BI utilizando o Pentaho](https://www.youtube.com/watch?v=emf8tpGypMo) <br>
 
+_Instalação e configuração Pentaho_
+
+Instalação do Java 8 ou Posterior <br>
+Instalação do Java JDK 8 ou Posterior <br>
+
 **Apache Airflow**
 
 [Apache Airflow na Prática: Do ZERO ao DEPLOY, com Python!](https://www.udemy.com/course/apache-airflow-bootcamp/) <br>
