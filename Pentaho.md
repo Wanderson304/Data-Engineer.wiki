@@ -28,8 +28,8 @@
 
 _Instalação e configuração Pentaho_
 
-Instalação do Java 8 x64 ou Posterior <br>
-Instalação do Java JDK 8 x64 ou Posterior <br>
+Instalação do Java 8 **x64** ou Posterior <br>
+Instalação do Java JDK 8 **x64** ou Posterior <br>
 
 **Apache Airflow**
 
