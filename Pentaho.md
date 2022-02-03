@@ -18,7 +18,6 @@
 5 - [Deploy stable ETL data integration with Pentaho PDI Advance](https://www.udemy.com/course/deploy-stable-etl-data-integration-with-pentaho-pdi-advance/) <br>
 6 - [Data Quality & Profiling with ETL Pentaho DI & DataCleaner](https://www.udemy.com/course/data-quality-data-profiling-with-pentaho-di-datacleaner/) <br>
 
-
 **Outros**
 
 [INSTALANDO E CONFIGURANDO PENTAHO BA SERVER E O PDI | DO DOWNLOAD A EXECUÇÃO](https://www.youtube.com/watch?v=f9jXIb0nHyo) <br>
@@ -44,6 +43,8 @@ Criar uma Variável de sistema com o caminho **C:\Program Files\Java\jre1.8.0_29
 Coloque o nome da variável de **PENTAHO_JAVA_HOME**
 
 **Obs:** _**após jre1. pode ser diferente de acordo com aversão do Java**_: <br>
+
+Para outro modelo de instalação clique [AQUI](https://alexsandroprado.com/post/618403279988310016/instala%C3%A7%C3%A3o-do-pentaho-data-integration-9-no) <br>
 
 **Apache Airflow**
 
