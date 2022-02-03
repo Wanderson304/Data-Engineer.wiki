@@ -36,15 +36,13 @@ Instalação do Java JDK 8 **x64** ou Posterior <br>
 
 Passo 2:
 
-Certifique-se que na variável de sistema _**Path**_ já existe o caminho _**bin**_ do Java. Caso não, é preciso adicionar. <br>
+Certifique-se que na variável de sistema _**Path**_ há o caminho _**bin**_ do **JDK** do Java. Caso não, é preciso adicionar. <br>
 
-Exe: **C:\Program Files\Java\jre1.8.0_241\bin**
+Exe: **C:\Program Files\Java\jdk\bin**
 
-Criar uma Variavel de sistema com o caminho **C:\Program Files\Java\jre1.8.0_241** <br>
+Criar uma Variável de sistema com o caminho **C:\Program Files\Java\jre1.8.0_291** <br>
 
 **Obs:** _**após jre1. pode ser diferente de acordo com aversão do Java**_: <br>
-
-Copiar o caminho 
 
 **Apache Airflow**
 
