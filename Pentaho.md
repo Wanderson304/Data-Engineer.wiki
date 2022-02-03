@@ -41,6 +41,7 @@ Certifique-se que na variável de sistema _**Path**_ há o caminho _**bin**_ do 
 Exe: **C:\Program Files\Java\jdk\bin**
 
 Criar uma Variável de sistema com o caminho **C:\Program Files\Java\jre1.8.0_291** <br>
+Coloque o nome da variável de **PENTAHO_JAVA_HOME**
 
 **Obs:** _**após jre1. pode ser diferente de acordo com aversão do Java**_: <br>
 
