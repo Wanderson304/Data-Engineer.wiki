@@ -25,11 +25,26 @@
 [Pentaho Data Integration (PDI): Muito mais que ETL!](https://www.youtube.com/watch?v=M1g2MSYPybk) <br>
 [Curso completo Pentaho - Espanhol](https://www.youtube.com/watch?v=o7If1a-gkyI&list=PLPgjON4ZM0JBdxxDUAfCS84X79e_2CLNQ) <br>
 [Como criar uma arquitetura de BI utilizando o Pentaho](https://www.youtube.com/watch?v=emf8tpGypMo) <br>
+[Criando Conexão com SQL Server no Pentaho Data Integration](https://3brs.com.br/2020/12/18/criando-conexao-com-sql-server-no-pentaho-data-integration/) <br>
 
 _Instalação e configuração Pentaho_
 
+Passo 1:
+
 Instalação do Java 8 **x64** ou Posterior <br>
 Instalação do Java JDK 8 **x64** ou Posterior <br>
+
+Passo 2:
+
+Certifique-se que na variável de sistema _**Path**_ já existe o caminho _**bin**_ do Java. Caso não, é preciso adicionar. <br>
+
+Exe: **C:\Program Files\Java\jre1.8.0_241\bin**
+
+Criar uma Variavel de sistema com o caminho **C:\Program Files\Java\jre1.8.0_241** <br>
+
+**Obs:** _**após jre1. pode ser diferente de acordo com aversão do Java**_: <br>
+
+Copiar o caminho 
 
 **Apache Airflow**
 
