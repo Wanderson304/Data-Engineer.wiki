@@ -30,8 +30,8 @@ _Instalação e configuração Pentaho_
 
 Passo 1:
 
-Instalação do Java 8 **x64** ou Posterior <br>
-Instalação do Java JDK 8 **x64** ou Posterior <br>
+Instalação do Java 8 **x64** ou Posterior [Baixe Aqui](https://www.java.com/pt-BR/download/ie_manual.jsp?locale=pt_BR)<br>
+Instalação do Java JDK 8 **x64** ou Posterior [Baixe Aqui](https://www.oracle.com/br/java/technologies/javase/javase8-archive-downloads.html) <br>
 
 Passo 2:
 
