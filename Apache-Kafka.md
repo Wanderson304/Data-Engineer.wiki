@@ -14,4 +14,7 @@ O Apache Kafka é um sistema de mensagens em tempo real, tolerante a falhas, e t
 07 - [Comunicação relâmpago entre serviços usando Nest.js e Apache Kafka](https://www.youtube.com/watch?v=9rIFuUUnmFE) <br>
 08 - [Kafka Connect: Integração entre sistemas na prática](https://www.youtube.com/watch?v=eJt2Ij244X0) <br>
 
+[Kafka e Kafka Connect na Prática com Marcelo Costa e Ronaldo Lanhellas](https://www.youtube.com/watch?v=Q5i3lPcM35k) <br>
+[Apache Kafka: Streaming e mensageria das grandes empresas](https://www.youtube.com/watch?v=HHYfCkW_ABY) <br>
+
 **Outros**
