@@ -1,0 +1,17 @@
+**Apache Airflow**
+
+[Doc Apache Airflow](https://airflow.apache.org/docs/apache-airflow/stable/) <br>
+
+[V Semana da Computação] Primeiros passos com o Apache Airflow](https://www.youtube.com/watch?v=Rodib2iiMGU) <br>
+[Automatizando com Airflow | [#devadev](https://www.youtube.com/hashtag/devadev) com Paula Ueda](https://www.youtube.com/watch?v=0UdMjt-FnY4) <br>
+[Live de Python [#123](https://www.youtube.com/hashtag/123) - Apache Airflow com Juan Funez](https://www.youtube.com/watch?v=LMk78Dmk0qU) <br>
+[Usando Airflow para orquestrar sua ETL. - Mayara Machado [PyBR2021]](https://www.youtube.com/watch?v=jRAmqPktkJY) <br>
+[Apache Airflow 2.0 no Kubernetes - Construindo e Orquestrando um Data Pipeline [ELT]](https://www.youtube.com/watch?v=sQzp9HD8Yto) <br>
+[Airflow Tutorial for Beginners - Full Course in 2 Hours 2022](https://www.youtube.com/watch?v=K9AnJ9_ZAXE) <br>
+
+[Apache Airflow na Prática: Do ZERO ao DEPLOY, com Python!](https://www.udemy.com/course/apache-airflow-bootcamp/) <br>
+[Apache Airflow | A Real-Time & Hands-On Course on Airflow](https://www.udemy.com/course/apache-airflow/) <br>
+
+**Outros**
+
+[????]() <br>
