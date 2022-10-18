@@ -26,7 +26,11 @@
 [Como criar uma arquitetura de BI utilizando o Pentaho](https://www.youtube.com/watch?v=emf8tpGypMo) <br>
 [Criando Conexão com SQL Server no Pentaho Data Integration](https://3brs.com.br/2020/12/18/criando-conexao-com-sql-server-no-pentaho-data-integration/) <br>
 
-_Instalação e configuração Pentaho_
+_Instalação e configuração Pentaho 6.1 ou 8.1_
+
+Passo 0:
+
+Baixe a pasta ZIP do Pentaho e extraia na unidade desejada
 
 Passo 1:
 
@@ -43,6 +47,10 @@ Criar uma Variável de sistema com o caminho **C:\Program Files\Java\jre1.8.0_29
 Coloque o nome da variável de **PENTAHO_JAVA_HOME**
 
 **Obs:** _**após jre1. pode ser diferente de acordo com aversão do Java**_: <br>
+
+Passo 2*:
+
+Para SQL Server instale o Driver JBDC. Veja o passo a passo [AQUI](http://holowczak.com/installing-microsoft-sql-server-jdbc-drivers-in-pentaho-data-integration-and-ba-server-tools/) <br> 
 
 Para outro modelo de instalação clique [AQUI](https://alexsandroprado.com/post/618403279988310016/instala%C3%A7%C3%A3o-do-pentaho-data-integration-9-no) <br>
 
