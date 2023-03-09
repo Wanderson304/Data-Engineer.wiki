@@ -25,6 +25,7 @@
 [Curso completo Pentaho - Espanhol](https://www.youtube.com/watch?v=o7If1a-gkyI&list=PLPgjON4ZM0JBdxxDUAfCS84X79e_2CLNQ) <br>
 [Como criar uma arquitetura de BI utilizando o Pentaho](https://www.youtube.com/watch?v=emf8tpGypMo) <br>
 [Criando Conexão com SQL Server no Pentaho Data Integration](https://3brs.com.br/2020/12/18/criando-conexao-com-sql-server-no-pentaho-data-integration/) <br>
+[Pentaho – Enviando E-mails](https://managebi.com/2021/03/15/pentaho-enviando-e-mails/) <br>
 
 _Instalação e configuração Pentaho 6.1 ou 8.1_
 
