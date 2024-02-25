@@ -15,7 +15,7 @@
 
 **Outros**
 
-- Iniciar banco airflow db init <br>
+- Iniciar banco: airflow db init <br>
 - Iniciar app: airflow webserver  <br>
 
 [Install Apache Airflow RPM on CentOS 7](https://www.restack.io/docs/airflow-knowledge-apache-installation-rpm-centos7) <br>
