@@ -15,7 +15,8 @@
 
 **Outros**
 
-- Quando terminar de instalar rodar o comando: airflow webserver -p 8080 <br>
+- Iniciar banco airflow db init <br>
+- Iniciar app: airflow webserver  <br>
 
 [Install Apache Airflow RPM on CentOS 7](https://www.restack.io/docs/airflow-knowledge-apache-installation-rpm-centos7) <br>
 [INSTALANDO O AIRFLOW NO CENTOS8](https://nvlan.com.br/comunidade/instalando-o-airflow-no-centos8/) <br>
