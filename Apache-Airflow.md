@@ -17,5 +17,6 @@
 
 - Quando terminar de instalar rodar o comando: airflow webserver -p 8080 <br>
 
+[Install Apache Airflow RPM on CentOS 7](https://www.restack.io/docs/airflow-knowledge-apache-installation-rpm-centos7) <br>
 [INSTALANDO O AIRFLOW NO CENTOS8](https://nvlan.com.br/comunidade/instalando-o-airflow-no-centos8/) <br>
 [How to uninstall Airflow?](https://stackoverflow.com/questions/55901414/how-to-uninstall-airflow) <br>
