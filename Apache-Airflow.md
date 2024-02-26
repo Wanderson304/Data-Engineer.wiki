@@ -1,6 +1,8 @@
 **Apache Airflow**
 
 [Doc Apache Airflow](https://airflow.apache.org/docs/apache-airflow/stable/) <br>
+[Doc Administration and Deployment](https://airflow.apache.org/docs/apache-airflow/stable/administration-and-deployment/index.html#) <br>
+[Doc Scheduler](https://airflow.apache.org/docs/apache-airflow/stable/administration-and-deployment/scheduler.html) <br>
 
 [Primeiros passos com o Apache Airflow: ETL fácil, robusto e de baixo custo](https://medium.com/data-hackers/primeiros-passos-com-o-apache-airflow-etl-f%C3%A1cil-robusto-e-de-baixo-custo-f80db989edae) <br>
 [[V Semana da Computação Primeiros passos com o Apache Airflow]](https://www.youtube.com/watch?v=Rodib2iiMGU) <br>
