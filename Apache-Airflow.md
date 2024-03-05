@@ -21,6 +21,7 @@
 - Iniciar app airflow: airflow webserver  <br>
 - Iniciar app airflow em uma posta especifica: airflow webserver  -p [porta]<br>
 
+[Instalando Airflow 2.0 com Docker para engenharia de dados](https://www.youtube.com/watch?v=w8Z--fpEpyU) - [[TOP]]<br>
 [Install Apache Airflow RPM on CentOS 7](https://www.restack.io/docs/airflow-knowledge-apache-installation-rpm-centos7) <br>
 [INSTALANDO O AIRFLOW NO CENTOS8](https://nvlan.com.br/comunidade/instalando-o-airflow-no-centos8/) <br>
 [How to uninstall Airflow?](https://stackoverflow.com/questions/55901414/how-to-uninstall-airflow) <br>
