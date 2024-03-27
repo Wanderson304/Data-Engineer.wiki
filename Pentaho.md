@@ -4,7 +4,6 @@
 
 1 - [ Arte da MODELAGEM DADOS em DW e SQL PARA INICIANTES](https://www.udemy.com/course/-modelagem-dados-em-dw-e-curso-sql-para-iniciantes/) - OK<br>
 2 - [Modelagem de Dados para DW - A Referência Definitiva](https://www.udemy.com/course/modelagem-de-dados-para-dw-a-referencia-definitiva/) <br>
-3 - [Desenhando Modelos Dimensionais para Data Warehouses (DIM1000)](https://ead.openin.com.br/curso/dim1000-desenhando-modelos-de-dados-dimensionais-para-data-warehouses/) <br>
 
 **Cursos ETL**
 
