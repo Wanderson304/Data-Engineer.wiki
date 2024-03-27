@@ -12,7 +12,7 @@
 1.0 - [PDI – PENTAHO DATA INTEGRATION (PRIMEIROS PASSOS)](https://github.com/Wanderson304/Data-Engineer/wiki/Pentaho/_edit) <br>
 1.0 - [CURSO DE BI COM PENTAHO (BUSINESS INTELLIGENCE)](https://www.youtube.com/watch?v=178e49-2MW8&list=PLqsTX_XreSqOkZGUKGTP7aZCF0mGlgCpu) <br>
 1.1 - [Curso de Integração de dados com Pentaho #1 - Revendo os conceitos](https://www.youtube.com/watch?v=9jtbygz9oyU&list=PLFVsvpCNEKjcHKLzep19KVPsUB_nUZcKt) <br>
-1.1 - [[Curso completo de pentaho - spoon](https://www.youtube.com/playlist?list=PLPgjON4ZM0JBdxxDUAfCS84X79e_2CLNQ) <br>
+1.1 - [Curso completo de Pentaho - spoon](https://www.youtube.com/playlist?list=PLPgjON4ZM0JBdxxDUAfCS84X79e_2CLNQ) <br>
 
 2 - [Pentaho Data Integration - ETL Essencial ](https://www.udemy.com/course/curso-pentaho-data-integration-pdi-kettle-bi-etl-essencial/) <br>
 3 - [Desenvolvendo Processos de ETL com Pentaho Data Integration (ETL1000) ](https://ead.openin.com.br/curso/etl1000-desenvolvendo-processos-de-etl-com-pdi/) <br>
