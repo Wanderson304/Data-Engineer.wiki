@@ -15,6 +15,10 @@
 [Apache Airflow na Prática: Do ZERO ao DEPLOY, com Python!](https://www.udemy.com/course/apache-airflow-bootcamp/) <br>
 [Apache Airflow | A Real-Time & Hands-On Course on Airflow](https://www.udemy.com/course/apache-airflow/) <br>
 
+**Séries**
+
+[Séries I - Apache Aiflow](https://www.youtube.com/watch?v=bbtUcWpwKWs&list=PLjwVjYMyoFoHhMuZU656MbqdN5QbTiOcY&index=11) <br>
+
 **Outros**
 
 - Iniciar banco: airflow db init <br>
