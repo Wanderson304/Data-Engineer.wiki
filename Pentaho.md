@@ -31,6 +31,7 @@
 [Criando Conexão com SQL Server no Pentaho Data Integration](https://3brs.com.br/2020/12/18/criando-conexao-com-sql-server-no-pentaho-data-integration/) <br>
 [**Pentaho – Enviar E-mails - Server GMAIL**](https://managebi.com/2021/03/15/pentaho-enviando-e-mails/) <br>
 [**Pentaho – Enviar E-mails - Server Office 365/Outlook**](https://cursos.alura.com.br/forum/topico-como-configuro-o-step-mail-corretamente-169488) <br>
+[Como criar conexao do PDI com postgresql](https://www.youtube.com/watch?v=KRrkAqLXJak) - [[TOP]] <br>
 
 _Instalação e configuração Pentaho 6.1 ou 8.1_
 
