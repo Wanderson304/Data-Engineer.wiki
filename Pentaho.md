@@ -11,6 +11,7 @@
 1.0 - [Treinamento ETL - Pentaho](https://www.youtube.com/watch?v=GxqOuZjwTkU&list=PLFVsvpCNEKjfhUIO_emVDN3e9_x8p77up) - <br>
 1.0 - [PDI – PENTAHO DATA INTEGRATION (PRIMEIROS PASSOS)](https://github.com/Wanderson304/Data-Engineer/wiki/Pentaho/_edit) <br>
 1.0 - [Tudo que você precisa saber sobre o Pentaho Server - PentahoCamp](https://www.youtube.com/watch?v=dPhwwp-FkIM&list=PLkGYYmUF4yS-lBexD6yKRQNAPX0wGsYWu) <br>
+1.0 - [DW + ETL + Pentaho](https://www.youtube.com/playlist?list=PLxm8nHbKxiP2d2x7eCZbRSnRpX-rc9RCQ) <br>
 
 1.0 - [CURSO DE BI COM PENTAHO (BUSINESS INTELLIGENCE)](https://www.youtube.com/watch?v=178e49-2MW8&list=PLqsTX_XreSqOkZGUKGTP7aZCF0mGlgCpu) <br>
 1.1 - [Curso de Integração de dados com Pentaho #1 - Revendo os conceitos](https://www.youtube.com/watch?v=9jtbygz9oyU&list=PLFVsvpCNEKjcHKLzep19KVPsUB_nUZcKt) <br>
