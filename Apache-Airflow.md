@@ -19,6 +19,10 @@
 
 [Séries I - Apache Aiflow](https://www.youtube.com/watch?v=bbtUcWpwKWs&list=PLjwVjYMyoFoHhMuZU656MbqdN5QbTiOcY&index=11) <br>
 
+**Instalação**
+
+[Doc instalação](https://airflow.apache.org/docs/apache-airflow/stable/howto/docker-compose/index.html) <br>
+
 **Outros**
 
 - Iniciar banco: airflow db init <br>
