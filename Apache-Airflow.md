@@ -20,7 +20,7 @@
 
 **Instalação**
 
-[Doc instalação](https://airflow.apache.org/docs/apache-airflow/stable/howto/docker-compose/index.html) <br>
+[Doc instalação](https://airflow.apache.org/docs/apache-airflow/stable/howto/docker-compose/index.html) - [[Funciona]]<br>
 
 **Outros**
 
