@@ -9,14 +9,13 @@
 
 0.0 - [INSTALANDO E CONFIGURANDO PENTAHO BA SERVER E O PDI | DO DOWNLOAD A EXECUÇÃO](https://www.youtube.com/watch?v=f9jXIb0nHyo) - OK <br>
 1.0 - [Treinamento ETL - Pentaho](https://www.youtube.com/watch?v=GxqOuZjwTkU&list=PLFVsvpCNEKjfhUIO_emVDN3e9_x8p77up) - <br>
-1.0 - [PDI – PENTAHO DATA INTEGRATION (PRIMEIROS PASSOS)](https://github.com/Wanderson304/Data-Engineer/wiki/Pentaho/_edit) <br>
 1.0 - [Tudo que você precisa saber sobre o Pentaho Server - PentahoCamp](https://www.youtube.com/watch?v=dPhwwp-FkIM&list=PLkGYYmUF4yS-lBexD6yKRQNAPX0wGsYWu) <br>
+1.0 - [Pentaho Data Integration - ETL Essencial ](https://www.udemy.com/course/curso-pentaho-data-integration-pdi-kettle-bi-etl-essencial/) <br>
 1.0 - [DW + ETL + Pentaho](https://www.youtube.com/playlist?list=PLxm8nHbKxiP2d2x7eCZbRSnRpX-rc9RCQ) <br>
 
 1.0 - [CURSO DE BI COM PENTAHO (BUSINESS INTELLIGENCE)](https://www.youtube.com/watch?v=178e49-2MW8&list=PLqsTX_XreSqOkZGUKGTP7aZCF0mGlgCpu) <br>
 1.1 - [Curso de Integração de dados com Pentaho #1 - Revendo os conceitos](https://www.youtube.com/watch?v=9jtbygz9oyU&list=PLFVsvpCNEKjcHKLzep19KVPsUB_nUZcKt) <br>
 1.1 - [Curso completo de Pentaho - spoon](https://www.youtube.com/playlist?list=PLPgjON4ZM0JBdxxDUAfCS84X79e_2CLNQ) <br>
-2 - [Pentaho Data Integration - ETL Essencial ](https://www.udemy.com/course/curso-pentaho-data-integration-pdi-kettle-bi-etl-essencial/) <br>
 
 3 - [Desenvolvendo Processos de ETL com Pentaho Data Integration (ETL1000) ](https://ead.openin.com.br/curso/etl1000-desenvolvendo-processos-de-etl-com-pdi/) <br>
 4 - [Desenvolvendo processos avançados de ETL com PDI (etl2000) ](https://ead.openin.com.br/curso/etl2000-desenvolvendo-processos-avancados-de-etl-com-pdi/) <br>
