@@ -17,6 +17,9 @@
 1.0 - [CURSO DE BI COM PENTAHO (BUSINESS INTELLIGENCE)](https://www.youtube.com/watch?v=178e49-2MW8&list=PLqsTX_XreSqOkZGUKGTP7aZCF0mGlgCpu) <br>
 05 - [Deploy stable ETL data integration with Pentaho PDI Advance](https://www.udemy.com/course/deploy-stable-etl-data-integration-with-pentaho-pdi-advance/) <br>
 
+06 - [PENTAHO PDI: ETL-Integração e Ingestão de dados - PARTE01](https://www.udemy.com/course/pentaho-pdi-etl-integracao-e-ingestao-de-dados/?couponCode=ST9MT71624) <br>
+07 - [PENTAHO PDI-Construção de Projetos de Data Warehouse-PARTE02](https://www.udemy.com/course/pentaho-pdi-construcao-de-projetos-de-data-warehouse/?couponCode=ST9MT71624) <br>
+
 **Outros**
 
 [Curso completo de Pentaho - spoon](https://www.youtube.com/playlist?list=PLPgjON4ZM0JBdxxDUAfCS84X79e_2CLNQ) - [[Várias funções]]<br>
