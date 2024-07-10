@@ -19,6 +19,7 @@
 
 06 - [PENTAHO PDI: ETL-Integração e Ingestão de dados - PARTE01](https://www.udemy.com/course/pentaho-pdi-etl-integracao-e-ingestao-de-dados/?couponCode=ST9MT71624) <br>
 07 - [PENTAHO PDI-Construção de Projetos de Data Warehouse-PARTE02](https://www.udemy.com/course/pentaho-pdi-construcao-de-projetos-de-data-warehouse/?couponCode=ST9MT71624) <br>
+08 - [Domine o Pentaho Data Integration: Do Básico ao Avançado](https://www.udemy.com/course/pentaho-data-integration-v93-do-zero-passo-a-passo/?couponCode=ST9MT71624) - [[Asistir as aulas avançadas]] <br>
 
 **Outros**
 
