@@ -15,8 +15,6 @@
 1.0 - [DW + ETL + Pentaho](https://www.youtube.com/watch?v=OnkZxHm8E_w&list=PLxm8nHbKxiP2d2x7eCZbRSnRpX-rc9RCQ) <br>
 
 1.0 - [CURSO DE BI COM PENTAHO (BUSINESS INTELLIGENCE)](https://www.youtube.com/watch?v=178e49-2MW8&list=PLqsTX_XreSqOkZGUKGTP7aZCF0mGlgCpu) <br>
-3 - [Desenvolvendo Processos de ETL com Pentaho Data Integration (ETL1000) ](https://ead.openin.com.br/curso/etl1000-desenvolvendo-processos-de-etl-com-pdi/) <br>
-4 - [Desenvolvendo processos avançados de ETL com PDI (etl2000) ](https://ead.openin.com.br/curso/etl2000-desenvolvendo-processos-avancados-de-etl-com-pdi/) <br>
 5 - [Deploy stable ETL data integration with Pentaho PDI Advance](https://www.udemy.com/course/deploy-stable-etl-data-integration-with-pentaho-pdi-advance/) <br>
 6 - [Data Quality & Profiling with ETL Pentaho DI & DataCleaner](https://www.udemy.com/course/data-quality-data-profiling-with-pentaho-di-datacleaner/) <br>
 
