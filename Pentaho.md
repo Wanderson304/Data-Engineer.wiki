@@ -16,7 +16,6 @@
 
 1.0 - [CURSO DE BI COM PENTAHO (BUSINESS INTELLIGENCE)](https://www.youtube.com/watch?v=178e49-2MW8&list=PLqsTX_XreSqOkZGUKGTP7aZCF0mGlgCpu) <br>
 5 - [Deploy stable ETL data integration with Pentaho PDI Advance](https://www.udemy.com/course/deploy-stable-etl-data-integration-with-pentaho-pdi-advance/) <br>
-6 - [Data Quality & Profiling with ETL Pentaho DI & DataCleaner](https://www.udemy.com/course/data-quality-data-profiling-with-pentaho-di-datacleaner/) <br>
 
 **Outros**
 
