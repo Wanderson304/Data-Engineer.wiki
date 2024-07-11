@@ -12,6 +12,7 @@
 [Airflow Tutorial for Beginners - Full Course in 2 Hours 2022](https://www.youtube.com/watch?v=K9AnJ9_ZAXE) <br>
 
 [Apache Airflow na Prática: Do ZERO ao DEPLOY, com Python!](https://www.udemy.com/course/apache-airflow-bootcamp/) <br>
+[Domine Apache Airflow: Pipelines de Engenharia de Dados](https://www.udemy.com/course/domine-apache-airflow/?couponCode=LETSLEARNNOWPP) <br>
 [Apache Airflow | A Real-Time & Hands-On Course on Airflow](https://www.udemy.com/course/apache-airflow/) <br>
 
 **Séries**
