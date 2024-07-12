@@ -1,6 +1,6 @@
 **ETL**
 
-**Cursos Modelagem DW**
+**Cursos de reforço de Modelagem DW**
 
 1.3 - [Modelagem de Dados para DW - A Referência Definitiva](https://www.udemy.com/course/modelagem-de-dados-para-dw-a-referencia-definitiva/?couponCode=2021PM25) <br>
 1.4 - [Data Warehouse - Aprenda do ZERO - Projeto](https://www.udemy.com/course/data-warehouse-aprenda-do-zero/?couponCode=2021PM25) - [[Maratonar em 1 dia]] <br>
