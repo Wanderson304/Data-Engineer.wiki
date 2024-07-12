@@ -22,6 +22,8 @@
 08.1 - [PENTAHO PDI e APACHE HOP: pipeline e tratamento em dados](https://www.udemy.com/course/pentaho-pdi-e-apache-hop-pipeline-e-tratamento-em-dados/?couponCode=ST9MT71624) <br>
 08.2 - [Domine o Pentaho Data Integration: Do Básico ao Avançado](https://www.udemy.com/course/pentaho-data-integration-v93-do-zero-passo-a-passo/?couponCode=ST9MT71624) - [[Asistir as aulas avançadas]] <br>
 
+Volte para  [formação](https://github.com/Wanderson304/Data-Engineer/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
+
 **Outros**
 
 [Curso completo de Pentaho - spoon](https://www.youtube.com/playlist?list=PLPgjON4ZM0JBdxxDUAfCS84X79e_2CLNQ) - [[Várias funções]]<br>
