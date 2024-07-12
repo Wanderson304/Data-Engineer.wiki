@@ -2,8 +2,6 @@
 
 **Cursos Modelagem**
 
-1.0 - [ Arte da MODELAGEM DADOS em DW e SQL PARA INICIANTES](https://www.udemy.com/course/-modelagem-dados-em-dw-e-curso-sql-para-iniciantes/) - Aula 01 - ... <br>
-1.1 - [Modelagem do Data Warehouse](https://www.alura.com.br/curso-online-modelagem-data-warehouse-atributos-hierarquia-indicadores) <br>
 1.3 - [Modelagem de Dados para DW - A Referência Definitiva](https://www.udemy.com/course/modelagem-de-dados-para-dw-a-referencia-definitiva/?couponCode=2021PM25) <br>
 1.4 - [Data Warehouse - Aprenda do ZERO - Projeto](https://www.udemy.com/course/data-warehouse-aprenda-do-zero/?couponCode=2021PM25) - [[Maratonar em 1 dia]] <br>
 
