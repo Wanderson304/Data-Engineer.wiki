@@ -4,6 +4,7 @@
 [Doc Administration and Deployment](https://airflow.apache.org/docs/apache-airflow/stable/administration-and-deployment/index.html#) <br>
 [Doc Scheduler](https://airflow.apache.org/docs/apache-airflow/stable/administration-and-deployment/scheduler.html) <br>
 
+[Tutorial Airflow usando banco de dados](https://www.youtube.com/watch?v=mMqaiNbeeUU&list=PLFeyfVYazTkIahiXiL0ialpIEEOI70OgI) <br>
 [ Semana da Computação Primeiros passos com o Apache Airflow](https://www.youtube.com/watch?v=Rodib2iiMGU) - ...<br>
 [Automatizando com Airflow |com Paula Ueda](https://www.youtube.com/watch?v=0UdMjt-FnY4) <br>
 [Live de Python - Apache Airflow com Juan Funez](https://www.youtube.com/watch?v=LMk78Dmk0qU) <br>
