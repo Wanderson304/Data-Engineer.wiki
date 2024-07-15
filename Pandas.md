@@ -12,11 +12,10 @@
 [Introdução a Pandas](https://www.youtube.com/playlist?list=PLwnip85KhroV69lBeAoPsTnm1TlA5pSqe)<br>
 [Curso de Processamento e Análise](https://www.youtube.com/playlist?list=PLfrA8M5OrNaL51WKmgsEnJveLx7oEOgEL)<br>
 [Análise de Dados com Pandas](https://www.udemy.com/course/analise-de-dados-com-pandas-t/?couponCode=KEEPLEARNING) <br>
+[Complete Data Analysis with Pandas : Hands-on Pandas Python](https://www.udemy.com/course/data-analysis-with-pandas-python) - [[Avançado]]<br>
 
 **Outros**
 
 [Pandas - Series & Dataframes](https://github.com/abhat222/Pandas/blob/master/pandas.ipynb) <br>
-[Python 3 Data Processing with Pandas, Matplotlib, and Plotly ](https://www.udemy.com/course/python-3-data-processing-with-pandas-matplotlib-and-plotly/) <br>
-[Data Analysis Course with Pandas : Hands on Pandas, Python](https://www.udemy.com/course/data-analysis-with-pandas-python/
-) <br>
+
 
