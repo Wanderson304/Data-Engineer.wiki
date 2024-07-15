@@ -7,6 +7,7 @@
 [Manipulação de Dados em Python/Pandas](https://www.youtube.com/watch?v=hD0uJln4S2Y&list=PL3ZslI15yo2pfkf7EGNR14xTwe-wZ2bNX) <br>
 [Introdução a Pandas](https://www.youtube.com/playlist?list=PLwnip85KhroV69lBeAoPsTnm1TlA5pSqe)<br>
 [Curso de Processamento e Análise](https://www.youtube.com/playlist?list=PLfrA8M5OrNaL51WKmgsEnJveLx7oEOgEL)<br>
+[Análise de Dados com Pandas](https://www.udemy.com/course/analise-de-dados-com-pandas-t/?couponCode=KEEPLEARNING) <br>
 
 **Outros**
 
