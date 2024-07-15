@@ -36,6 +36,7 @@ Vá para Formação [Intermediários II - Processamento de Dadosormação](https
 [**Pentaho – Enviar E-mails - Server Office 365/Outlook**](https://cursos.alura.com.br/forum/topico-como-configuro-o-step-mail-corretamente-169488) <br>
 [Como criar conexao do PDI com postgresql](https://www.youtube.com/watch?v=KRrkAqLXJak) - [[TOP]] <br>
 [Pentaho Kettle Spoon - Aula 002 - Usando Java e Javascript step](https://www.youtube.com/watch?v=KMx-mkB2338) [[TOP]] <br>
+[Criando fake api REST com json-server e nodejs para testes](https://www.youtube.com/watch?v=MerUfBFmO78&t=100s) <br>
 
 [Transforming Your Data with JavaScript Code and the JavaScript Step]() <br>
 _Instalação e configuração Pentaho 6.1 ou 8.1_
