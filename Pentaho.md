@@ -1,5 +1,12 @@
 **ETL**
 
+[Doc Pentaho - Geral](https://docs.hitachivantara.com/p/pentaho-dia) <br>
+[Doc Pentaho PDI- Técnica](https://docs.hitachivantara.com/r/en-us/pentaho-data-integration-and-analytics/10.1.x/mk-95pdia003) <br>
+[Pentaho Schema Workbench](https://docs.hitachivantara.com/r/en-us/pentaho-data-integration-and-analytics/10.1.x/mk-95pdia009) <br>
+
+[Doc Administer Pentaho Data Catalog](https://docs.hitachivantara.com/r/en-us/pentaho-data-catalog/10.1.x/mk-95pdc002/manage-pentaho-data-catalog) <br>
+[Doc Pentaho Data Storage Optimizer](https://docs.hitachivantara.com/r/en-us/pentaho-data-storage-optimizer/10.1.x/mk-95pdso000/what-is-new-in-pentaho-data-storage-optimizer-for-10.1) <br>
+
 **Cursos de reforço de Modelagem DW**
 
 1.3 - [Modelagem de Dados para DW - A Referência Definitiva](https://www.udemy.com/course/modelagem-de-dados-para-dw-a-referencia-definitiva/?couponCode=2021PM25) <br>
