@@ -1,5 +1,9 @@
 **Pandas**
 
+[Doc pandas - Geral](https://pandas.pydata.org/docs/) <br>
+[Doc Pandas - Guia](https://pandas.pydata.org/docs/user_guide/index.html#user-guide) <br>
+[Doc Pandas - Técnica](https://pandas.pydata.org/docs/getting_started/index.html#getting-started) <br>
+
 **Treinamentos**
 
 [Analista de Dados com Python e Pandas](https://www.youtube.com/watch?v=5kepfx0RquY&list=PL3Fmwz_E1hXRWxIkP843DiDf0ZeqgftTy)<br>
