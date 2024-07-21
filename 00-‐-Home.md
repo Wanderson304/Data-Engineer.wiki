@@ -2,9 +2,10 @@
 
 **Roteiro de habilidades**  <br>
 
+- Pentaho <br>
 - Python <br>
 - PySpark <br>
-- Pentaho <br>
+- Panda <br>
 - Azure Databricks <br>
 - Snowflake <br>
 
