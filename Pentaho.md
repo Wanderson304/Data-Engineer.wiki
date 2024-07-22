@@ -48,6 +48,7 @@ Vá para Formação [Intermediários II - Processamento de Dados](https://github
 [Transforming Your Data with JavaScript Code and the JavaScript Step](https://www.youtube.com/watch?v=7ci4TsraumQ) <br>
 [Como interpretar arquivo JSON com Pentaho](https://www.youtube.com/watch?v=LT_ROy54cIg) <br>
 [Café com Pentaho - E09 - Usando Metadata Injection para otimizar o ETL](https://www.youtube.com/watch?v=78z8SY3aCFc) <br>
+[Buscando dados de uma API usando o PDI](https://www.youtube.com/watch?v=hTRlEnOav4o) - [[TOP]]<br>
 
 _Instalação e configuração Pentaho 6.1 ou 8.1_
 
@@ -98,3 +99,4 @@ _Pentaho BI server_ <br>
 _Pentaho Metada Data Editor_ <br>
 
 [Pentaho Metada Data Editor](https://www.youtube.com/watch?v=dH0zRd1Ub9I) <br>
+[Pentaho Metadata Step - Basic example](https://www.youtube.com/watch?v=cFrLrEL74eI) <br>
