@@ -47,6 +47,7 @@ Vá para Formação [Intermediários II - Processamento de Dados](https://github
 [Como interpretar arquivo JSON com Pentaho](https://www.youtube.com/watch?v=LT_ROy54cIg) <br>
 [Transforming Your Data with JavaScript Code and the JavaScript Step](https://www.youtube.com/watch?v=7ci4TsraumQ) <br>
 [Como interpretar arquivo JSON com Pentaho](https://www.youtube.com/watch?v=LT_ROy54cIg) <br>
+[Café com Pentaho - E09 - Usando Metadata Injection para otimizar o ETL](https://www.youtube.com/watch?v=78z8SY3aCFc) <br>
 
 _Instalação e configuração Pentaho 6.1 ou 8.1_
 
@@ -78,7 +79,22 @@ Para outro modelo de instalação clique [AQUI](https://alexsandroprado.com/post
 
 **Modulos do Pentaho**
 
-PDI <br>
-Pentaho Schema Workbench (Cubos OLAP) <br> 
-Pentaho BI server <br>
-Pentaho Report Designer <br>
+_PDI_ <br>
+
+[????]() <br>
+
+_Pentaho Schema Workbench (Cubos OLAP)_ <br> 
+
+[????]() <br>
+
+_Pentaho Report Designer_ <br>
+
+[????]() <br>
+
+_Pentaho BI server_ <br>
+
+[????]() <br>
+
+_Pentaho Metada Data Editor_ <br>
+
+[Pentaho Metada Data Editor](https://www.youtube.com/watch?v=dH0zRd1Ub9I) <br>
