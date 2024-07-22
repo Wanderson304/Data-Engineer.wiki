@@ -84,6 +84,11 @@ _PDI_ <br>
 
 [????]() <br>
 
+_Pentaho CTools_ <br>
+
+[PENTAHO CTOOLS - Tudo sobre a ferramenta de Dashboards](https://www.youtube.com/watch?v=nFzons4upsU&t=2122s) <br>
+[Pentaho Ctools - CDE duplicate elements and drag and drop](https://www.youtube.com/watch?v=_nQk7060aVI) <br>
+
 _Pentaho Schema Workbench (Cubos OLAP)_ <br> 
 
 [????]() <br>
