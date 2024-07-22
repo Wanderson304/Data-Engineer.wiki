@@ -84,6 +84,13 @@ _PDI_ <br>
 
 [????]() <br>
 
+_Pentaho CDE_ <br>
+
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+
 _Pentaho CTools_ <br>
 
 [PENTAHO CTOOLS - Tudo sobre a ferramenta de Dashboards](https://www.youtube.com/watch?v=nFzons4upsU&t=2122s) <br>
