@@ -30,6 +30,13 @@
 - Iniciar app airflow: airflow webserver  <br>
 - Iniciar app airflow em uma posta especifica: airflow webserver  -p [porta]<br>
 
+**Apache Airflow**
+
+[Curso Apache Airflow na Prática: Do ZERO ao DEPLOY, com Python!](https://www.udemy.com/course/apache-airflow-bootcamp/) <br>
+[Curso Apache Airflow on AWS EKS: The Hands-On Guide](https://www.udemy.com/course/apache-airflow-on-aws-eks-the-hands-on-guide/) <br>
+[Curso Apache Airflow: The Operators Guide](https://www.udemy.com/course/apache-airflow-the-operators-guide/) <br>
+[Curso Apache Airflow 2.0 using Docker, Docker Swarm](https://www.udemy.com/course/apache-airflow-using-docker-docker-swarm/) <br>
+
 [Instalando Airflow 2.0 com Docker para engenharia de dados](https://www.youtube.com/watch?v=w8Z--fpEpyU) - [[TOP]]<br>
 [Install Apache Airflow RPM on CentOS 7](https://www.restack.io/docs/airflow-knowledge-apache-installation-rpm-centos7) <br>
 [INSTALANDO O AIRFLOW NO CENTOS8](https://nvlan.com.br/comunidade/instalando-o-airflow-no-centos8/) <br>
