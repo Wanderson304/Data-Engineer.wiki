@@ -86,10 +86,10 @@ _PDI_ <br>
 
 _Pentaho CDE_ <br>
 
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
+[Projeto Dash com  PDI CDE](https://www.youtube.com/watch?v=jsRUpBXdcck&list=PLK35kLfkcOIww9iSXfHMy5VM38-95aXDs) <br>
+[Creating a Dashboard with CDE Pentaho](https://www.youtube.com/watch?v=EpXSwvCB9sA) <br>
+[Dashboards com Pentaho - Do zero ao avançado!](https://www.youtube.com/watch?v=KumP833f5LQ&list=PLxQ1KFaN6aKTD5F6Bimng-rSpRvCN3-AN) <br>
+[Série Pentaho CDE dashboards](https://www.youtube.com/watch?v=Yo_qQi1xdIA&list=PLJ_F_2zf92egHbwzABLpfsZbpHr-FNHO1&index=24) <br>
 
 _Pentaho CTools_ <br>
 
