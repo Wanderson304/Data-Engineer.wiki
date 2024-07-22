@@ -44,8 +44,9 @@ Vá para Formação [Intermediários II - Processamento de Dados](https://github
 [Como criar conexao do PDI com postgresql](https://www.youtube.com/watch?v=KRrkAqLXJak) - [[TOP]] <br>
 [Pentaho Kettle Spoon - Aula 002 - Usando Java e Javascript step](https://www.youtube.com/watch?v=KMx-mkB2338) [[TOP]] <br>
 [Criando fake api REST com json-server e nodejs para testes](https://www.youtube.com/watch?v=MerUfBFmO78&t=100s) <br>
+[Como interpretar arquivo JSON com Pentaho](https://www.youtube.com/watch?v=LT_ROy54cIg) <br>
+[Transforming Your Data with JavaScript Code and the JavaScript Step](https://www.youtube.com/watch?v=7ci4TsraumQ) <br>
 
-[Transforming Your Data with JavaScript Code and the JavaScript Step]() <br>
 _Instalação e configuração Pentaho 6.1 ou 8.1_
 
 Passo 0:
@@ -80,3 +81,9 @@ PDI <br>
 Pentaho Schema Workbench (Cubos OLAP) <br> 
 Pentaho BI server <br>
 Pentaho Report Designer <br>
+
+**Sites e Blogs**
+
+[]() <br>
+[]() <br>
+[]() <br>
