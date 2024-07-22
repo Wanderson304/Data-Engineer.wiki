@@ -74,3 +74,9 @@ Para SQL Server instale o Driver JBDC. Veja o passo a passo [AQUI](http://holowc
 
 Para outro modelo de instalação clique [AQUI](https://alexsandroprado.com/post/618403279988310016/instala%C3%A7%C3%A3o-do-pentaho-data-integration-9-no) <br>
 
+**Modulos do Pentaho**
+
+PDI <br>
+Pentaho Schema Workbench (Cubos OLAP) <br> 
+Pentaho BI server <br>
+Pentaho Report Designer <br>
