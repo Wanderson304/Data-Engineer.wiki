@@ -74,9 +74,3 @@ Para SQL Server instale o Driver JBDC. Veja o passo a passo [AQUI](http://holowc
 
 Para outro modelo de instalação clique [AQUI](https://alexsandroprado.com/post/618403279988310016/instala%C3%A7%C3%A3o-do-pentaho-data-integration-9-no) <br>
 
-**Apache Airflow**
-
-[Apache Airflow na Prática: Do ZERO ao DEPLOY, com Python!](https://www.udemy.com/course/apache-airflow-bootcamp/) <br>
-[Apache Airflow on AWS EKS: The Hands-On Guide](https://www.udemy.com/course/apache-airflow-on-aws-eks-the-hands-on-guide/) <br>
-[Apache Airflow: The Operators Guide](https://www.udemy.com/course/apache-airflow-the-operators-guide/) <br>
-[Apache Airflow 2.0 using Docker, Docker Swarm](https://www.udemy.com/course/apache-airflow-using-docker-docker-swarm/) <br>
