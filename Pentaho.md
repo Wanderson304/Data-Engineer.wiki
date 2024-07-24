@@ -50,7 +50,7 @@ Vá para Formação [Intermediários II - Processamento de Dados](https://github
 [Café com Pentaho - E09 - Usando Metadata Injection para otimizar o ETL](https://www.youtube.com/watch?v=78z8SY3aCFc) <br>
 [Buscando dados de uma API usando o PDI](https://www.youtube.com/watch?v=hTRlEnOav4o) - [[TOP]]<br>
 [Como inserir dados de um arquivo excel para um database com o pentaho com tabela existente](https://www.youtube.com/watch?v=mJRlPyRNvo4) - [[TOP]]<br>
-[ETL | CONSUMINDO DADOS DE UMA API REST COM PENTAHO DATA INTEGRATION (PDI)](https://www.youtube.com/watch?v=gs-VtcCAIDU) <br>
+[ETL | CONSUMINDO DADOS DE UMA API REST COM PENTAHO DATA INTEGRATION (PDI)](https://www.youtube.com/watch?v=gs-VtcCAIDU) - [[TOP]]<br>
 
 _Instalação e configuração Pentaho 6.1 ou 8.1_
 
