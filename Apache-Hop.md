@@ -10,8 +10,8 @@
 [Criando Seu Primeiro Pipeline de ETL no Apache Hop](https://www.youtube.com/watch?v=VP6K3AT6c3Y) <br>
 [TREINAMENTO DE APACHE HOP](https://www.youtube.com/watch?v=NCyWWax5qkQ) <br>
 [Formação Apache Hop](https://www.youtube.com/watch?v=w6OqG-zpbtg&list=PLpwsfJ_y4Bhw0l53sSl9U7uUOHI0wnu_H) <br>
-[]() <br>
-[]() <br>
+[APACHE HOP: Integração e Ingestão de dados - PARTE01](https://www.udemy.com/course/apache-hop-integracao-e-ingestao-de-dados/?couponCode=KEEPLEARNING) <br>
+[Construa Projetos de Data Warehouse com APACHE HOP - PARTE02](https://www.udemy.com/course/construa-projetos-de-data-warehouse-com-apache-hop/?couponCode=KEEPLEARNING) <br>
 
 **Outros**
 
