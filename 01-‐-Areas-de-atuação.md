@@ -9,7 +9,7 @@ Obs: [[realizar projetos de Engenharia de dados baseado nas áreas/segmento abai
 - Atendimento <br>
 - Vendas <br>
 
-**Simulação de ambientes/Operação**
+**Simulação de ambientes/Empresa**
 
 - Banco (Nubank) <br>
 - Ecommerce (mercado Livre) <br>
