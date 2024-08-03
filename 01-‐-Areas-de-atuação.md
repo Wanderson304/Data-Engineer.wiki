@@ -1,6 +1,6 @@
 **Áreas de atuação**
 
-Obs: [[realizar projetos de Engenharia de dados baseado nas áreas abaixo ]] <br>
+Obs: [[realizar projetos de Engenharia de dados baseado nas áreas/segmento abaixo ]] <br>
 
 - Financeira <br>
 - Logística <br>
@@ -8,3 +8,4 @@ Obs: [[realizar projetos de Engenharia de dados baseado nas áreas abaixo ]] <br
 - Operações (Resultados operacionais) <br>
 - Atendimento <br>
 - Vendas <br>
+
