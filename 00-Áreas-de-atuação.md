@@ -5,5 +5,6 @@ Obs: realizar projetos de Engenharia de dados baseado nas áreas abaixo <br>
 - Financeira <br>
 - Logística <br>
 - Bancos <br>
-- Operações (Resultados) <br>
+- Operações (Resultados operacionais) <br>
 - Atendimento <br>
+- Vendas <br>
