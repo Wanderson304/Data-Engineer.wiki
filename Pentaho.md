@@ -51,6 +51,7 @@ Vá para Formação [Intermediários II - Processamento de Dados](https://github
 [Buscando dados de uma API usando o PDI](https://www.youtube.com/watch?v=hTRlEnOav4o) - [[TOP]]<br>
 [Como inserir dados de um arquivo excel para um database com o pentaho com tabela existente](https://www.youtube.com/watch?v=mJRlPyRNvo4) - [[TOP]]<br>
 [ETL | CONSUMINDO DADOS DE UMA API REST COM PENTAHO DATA INTEGRATION (PDI)](https://www.youtube.com/watch?v=gs-VtcCAIDU) - [[TOP]]<br>
+[Pentaho - Agendamento de Job](https://www.youtube.com/watch?v=C7BDIyo6hHQ) <br>
 
 _Instalação e configuração Pentaho 6.1 ou 8.1_
 
