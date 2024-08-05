@@ -53,7 +53,8 @@ Vá para Formação [Intermediários II - Processamento de Dados](https://github
 [ETL | CONSUMINDO DADOS DE UMA API REST COM PENTAHO DATA INTEGRATION (PDI)](https://www.youtube.com/watch?v=gs-VtcCAIDU) - [[TOP]]<br>
 [Pentaho - Agendamento de Job](https://www.youtube.com/watch?v=C7BDIyo6hHQ) <br>
 [Enviando e-mail pelo Pentaho](https://www.youtube.com/watch?v=_dlbiDyiM-k) <br>
-[ENVIAR E-MAIL COM PDI PT2 - ChoraPDI ](https://www.youtube.com/watch?v=e-UGnWKb4TU) - [[TOP]]<br>
+[ENVIAR E-MAIL PERSONALIZADO COM PDI - ChoraPDI - Parte 1](https://www.youtube.com/watch?v=-B2hqAWWJ5Q) <br>
+[ENVIAR E-MAIL PERSONALIZADO COM PDI - ChoraPDI - Parte 2](https://www.youtube.com/watch?v=e-UGnWKb4TU) - [[TOP]]<br>
 [ENVIAR MENSAGENS AUTOMÁTICAS NO WHATSAPP](https://www.youtube.com/watch?v=0TOuYxF2WQQ) - [[TOP]]<br>
 
 _Instalação e configuração Pentaho 6.1 ou 8.1_
