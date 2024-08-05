@@ -56,6 +56,7 @@ Vá para Formação [Intermediários II - Processamento de Dados](https://github
 [ENVIAR E-MAIL PERSONALIZADO COM PDI - ChoraPDI - Parte 1](https://www.youtube.com/watch?v=-B2hqAWWJ5Q) - [[TOP]]<br>
 [ENVIAR E-MAIL PERSONALIZADO COM PDI - ChoraPDI - Parte 2](https://www.youtube.com/watch?v=e-UGnWKb4TU) - [[TOP]]<br>
 [ENVIAR MENSAGENS AUTOMÁTICAS NO WHATSAPP](https://www.youtube.com/watch?v=0TOuYxF2WQQ) - [[TOP]]<br>
+[Como fazer laço de repetição (FOR / FOREACH) no Pentaho Data Integration](https://www.youtube.com/watch?v=RiicxyvLDUc) <br>
 
 _Instalação e configuração Pentaho 6.1 ou 8.1_
 
