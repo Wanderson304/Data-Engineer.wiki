@@ -42,3 +42,5 @@
 [INSTALANDO O AIRFLOW NO CENTOS8](https://nvlan.com.br/comunidade/instalando-o-airflow-no-centos8/) <br>
 [How to uninstall Airflow?](https://stackoverflow.com/questions/55901414/how-to-uninstall-airflow) <br>
 [Mostrar logs do Airflow](https://docs.astronomer.io/astro/view-logs) <br>
+
+Focar em [Databricks](https://github.com/Wanderson304/Data-Engineer/wiki/Databricks) - [[Se torne especialista]]<br>
