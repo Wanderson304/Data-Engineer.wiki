@@ -11,3 +11,5 @@
 [Criando um Data Pipeline Fim a Fim no Apache Spark com SQL](https://www.youtube.com/watch?v=CLuq1Z6VqIE) <br>
 [Construção de um Pipeline de Dados no Databricks ](https://www.youtube.com/watch?v=YuFG--utxaA) <br>
 [Projeto Data Engineering Rescue](https://www.youtube.com/playlist?list=PLeblJhqzZe1r5w7OM-k-Y73J70CfVI23u) <br>
+[ETL com os Dados da ZAP Imóveis utilizando Databricks e Azure DataLake Gen 1](https://www.youtube.com/watch?v=3DuV53on58g&t=86s) <br>
+[Como fazer uma carga full de um Data Warehouse (DW) usando o Pentaho Data Integrator (PDI)](https://www.youtube.com/watch?v=Lq2eY7z2SuE) <br>
