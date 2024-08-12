@@ -5,6 +5,7 @@
 [Comunidado](https://www.youtube.com/@Comunidados) - [[Pentaho]]<br>
 [Café com Pentanho](https://www.youtube.com/c/Caf%C3%A9comPentaho/videos) - [[Pentaho]] <br>
 [Rafael Arruda](https://www.youtube.com/@arrudaconsulting) - [[Pentaho]] <br>
+[Site comunidade de Ciencias de dados - Global](https://www.kaggle.com/) <br>
 
 **Recursos**
 
