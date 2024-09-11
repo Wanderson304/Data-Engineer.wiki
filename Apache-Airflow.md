@@ -15,6 +15,7 @@
 [Apache Airflow na Prática: Do ZERO ao DEPLOY, com Python!](https://www.udemy.com/course/apache-airflow-bootcamp/) <br>
 [Domine Apache Airflow: Pipelines de Engenharia de Dados](https://www.udemy.com/course/domine-apache-airflow/?couponCode=LETSLEARNNOWPP) <br>
 [Apache Airflow | A Real-Time & Hands-On Course on Airflow](https://www.udemy.com/course/apache-airflow/) <br>
+[Trabalhando com Apache Airflow no Kubernetes](https://www.youtube.com/watch?v=_teX-jw55Y0) <br>
 
 **Séries**
 
