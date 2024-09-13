@@ -12,3 +12,10 @@
 - Azure Databricks <br>
 - Snowflake <br>
 
+[[KIT DE ENGENHEIRO DE DADOS AZURE]] <BR>
+
+- Azure Databricks <br>
+- Azure Data Factory <br>
+- Azure Synapse Analytics <br>
+- Azure Data Lake Store <br>
+
