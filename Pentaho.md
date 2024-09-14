@@ -7,10 +7,6 @@
 [Doc Administer Pentaho Data Catalog](https://docs.hitachivantara.com/r/en-us/pentaho-data-catalog/10.1.x/mk-95pdc002/manage-pentaho-data-catalog) <br>
 [Doc Pentaho Data Storage Optimizer](https://docs.hitachivantara.com/r/en-us/pentaho-data-storage-optimizer/10.1.x/mk-95pdso000/what-is-new-in-pentaho-data-storage-optimizer-for-10.1) <br>
 
-**Cursos de reforço de Modelagem DW**
-
-1.4 - [Data Warehouse - Aprenda do ZERO - Projeto](https://www.udemy.com/course/data-warehouse-aprenda-do-zero/?couponCode=2021PM25) - [[Maratonar em 1 dia]] <br>
-
 **Cursos ETL**
 
 0.0 - [INSTALANDO E CONFIGURANDO PENTAHO BA SERVER E O PDI | DO DOWNLOAD A EXECUÇÃO](https://www.youtube.com/watch?v=f9jXIb0nHyo) - OK <br>
@@ -28,6 +24,7 @@
 07 - [PENTAHO PDI-Construção de Projetos de Data Warehouse-PARTE02](https://www.udemy.com/course/pentaho-pdi-construcao-de-projetos-de-data-warehouse/?couponCode=ST9MT71624) <br>
 08.1 - [PENTAHO PDI e APACHE HOP: pipeline e tratamento em dados](https://www.udemy.com/course/pentaho-pdi-e-apache-hop-pipeline-e-tratamento-em-dados/?couponCode=ST9MT71624) <br>
 08.2 - [Domine o Pentaho Data Integration: Do Básico ao Avançado](https://www.udemy.com/course/pentaho-data-integration-v93-do-zero-passo-a-passo/?couponCode=ST9MT71624) - [[Asistir as aulas avançadas]] <br>
+08.3 - [Data Warehouse - Aprenda do ZERO - Projeto](https://www.udemy.com/course/data-warehouse-aprenda-do-zero/?couponCode=2021PM25) - [[Maratonar em 1 dia]] <br>
 
 Vá para Formação [Intermediários II - Processamento de Dados](https://github.com/Wanderson304/Data-Engineer/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 
