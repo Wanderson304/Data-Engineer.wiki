@@ -5,6 +5,10 @@
 [Doc Scheduler](https://airflow.apache.org/docs/apache-airflow/stable/administration-and-deployment/scheduler.html) <br>
 
 [Tutorial Airflow usando banco de dados](https://www.youtube.com/watch?v=mMqaiNbeeUU&list=PLFeyfVYazTkIahiXiL0ialpIEEOI70OgI) <br>
+[Apache Airflow Tutorial](https://www.youtube.com/playlist?list=PLLNidqMOzeD5yXv9lDtBM-VJ5-1F-ZdXI) <br>
+[]() <br>
+[]() <br>
+
 [ Semana da Computação Primeiros passos com o Apache Airflow](https://www.youtube.com/watch?v=Rodib2iiMGU) - ...<br>
 [Automatizando com Airflow |com Paula Ueda](https://www.youtube.com/watch?v=0UdMjt-FnY4) <br>
 [Live de Python - Apache Airflow com Juan Funez](https://www.youtube.com/watch?v=LMk78Dmk0qU) <br>
@@ -20,6 +24,9 @@
 **Séries**
 
 [Séries I - Apache Aiflow](https://www.youtube.com/watch?v=bbtUcWpwKWs&list=PLjwVjYMyoFoHhMuZU656MbqdN5QbTiOcY&index=11) <br>
+[Construindo Pipelines de Dados com Astro Python SDK, dbt & Apache Airflow](https://www.youtube.com/watch?v=jR_5i0cJ-wk) <br>
+[Construindo Pipelines de Dados Utilizando Melhores Práticas com Apache Airflow](https://www.youtube.com/watch?v=YFqMfF_XIGk) <br>
+[Aprenda AWS, AZURE e GCP - Pipeline de dados com Airflow e Containers](https://www.youtube.com/watch?v=GqgWGZtC-3w) <br>
 
 **Instalação**
 
