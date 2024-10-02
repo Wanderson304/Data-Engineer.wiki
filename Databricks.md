@@ -8,5 +8,9 @@ Associado a [Microsoft Fabric](https://github.com/Wanderson304/BI-Plataforma-Mic
 
 [Projeto em SQL - Como analisar vendas de notebooks usando SQL](https://www.youtube.com/watch?v=ci3ldv3zd_I) <br>
 [Databricks Developer SQL e Python](https://www.youtube.com/playlist?list=PL_b3PX9XGVYOdTZnKmR11IrZxYUKVN5SY) <br>
+
+[Treinamento hands-on Databricks e Lakehouse (Dia 1)](https://www.youtube.com/watch?v=z_dFXqBE3I4&list=PLSW4s0b2suDbcduVq5YcXu425REtsD5v8&index=4) <br>
+[Treinamento hands-on Databricks e Lakehouse (Dia 2)](https://www.youtube.com/watch?v=vmqESnoAE1Y&list=PLSW4s0b2suDbcduVq5YcXu425REtsD5v8&index=3) <br>
+
 [APACHE KAFKA e Databricks: Streaming e Processamento](https://www.udemy.com/course/apache-kafka-e-databricks-streaming-e-processamento/?couponCode=KEEPLEARNING) <br>
 [Databricks 0 a 100 - [0]](https://www.youtube.com/watch?v=E-iIV3iZKbo&list=PLy2IJsqpHpt5sivHwWQ_N950WvvtREHrh) <br>
