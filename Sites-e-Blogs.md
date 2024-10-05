@@ -1,7 +1,7 @@
 
 **Sites e Blogs**
 
-[Jornada De Dados](https://www.youtube.com/@JornadaDeDados) <br>
+[Jornada De Dados](https://www.youtube.com/@JornadaDeDados) - [[Vários projetos]]<br>
 [Cursos de Enganharia Udemy - Professor Ninj](https://www.udemy.com/user/grimaldo-lopes-de-oliveira/) - [[TOP]] <br>
 [Comunidado](https://www.youtube.com/@Comunidados) - [[Pentaho]]<br>
 [Café com Pentanho](https://www.youtube.com/c/Caf%C3%A9comPentaho/videos) - [[Pentaho]] <br>
