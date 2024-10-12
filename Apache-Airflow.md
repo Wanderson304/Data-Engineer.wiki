@@ -19,6 +19,7 @@
 [Domine Apache Airflow: Pipelines de Engenharia de Dados](https://www.udemy.com/course/domine-apache-airflow/?couponCode=LETSLEARNNOWPP) <br>
 [Apache Airflow | A Real-Time & Hands-On Course on Airflow](https://www.udemy.com/course/apache-airflow/) <br>
 [Trabalhando com Apache Airflow no Kubernetes](https://www.youtube.com/watch?v=_teX-jw55Y0) <br>
+[WORKSHOP: Desenvolvendo Pipelines de Dados Modernos com Apache Airflo](https://www.youtube.com/watch?v=6OmAx0BkRGQ&list=PL6X1uOqoBPc3DLh3nTBdVQ5htzT3B7mMq) <br>
 
 **Séries**
 
