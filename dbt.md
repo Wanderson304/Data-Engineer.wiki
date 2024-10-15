@@ -12,4 +12,5 @@
 [DBT e Elementary: SQL e Observabilidade para Pipeline de Dados ](https://www.youtube.com/watch?v=IByqGAkQC_8) <br>
 [Dbt: Crie e Execute Pipelines de Engenharia de Dados](https://www.udemy.com/course/dbt-pipelines-de-engenharia-de-dados/?couponCode=KEEPLEARNING) <br>
 [Do 0 ao Data Warehouse com Erathos, dbt e BigQuery](https://www.udemy.com/course/do-0-ao-data-warehouse-com-erathos-dbt-e-bigquery/?couponCode=ACCAGE0923) <br>
+[Especialização Engenharia de Dados com DBT](https://engenhariadedadosacademy.com/specialization/dbt/?utm_source=curseduca-banner) <br>
 
