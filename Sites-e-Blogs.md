@@ -3,6 +3,7 @@
 
 [Jornada De Dados](https://www.youtube.com/@JornadaDeDados) - [[Vários projetos]]<br>
 [Cursos de Enganharia Udemy - Professor Ninj](https://www.udemy.com/user/grimaldo-lopes-de-oliveira/) - [[TOP]] <br>
+[Academia de Engenharia de Dados](https://engenhariadedadosacademy.com/) <br>
 [Comunidado](https://www.youtube.com/@Comunidados) - [[Pentaho]]<br>
 [Café com Pentanho](https://www.youtube.com/c/Caf%C3%A9comPentaho/videos) - [[Pentaho]] <br>
 [Rafael Arruda](https://www.youtube.com/@arrudaconsulting) - [[Pentaho]] <br>
