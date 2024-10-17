@@ -2,6 +2,8 @@
 
 [Doc Delta Lake](https://docs.delta.io/latest/index.html) <br>
 
+Associado a [Data-Lakehouse](https://github.com/Wanderson304/Data-Engineer/wiki/Data-Lakehouse) <br>
+
 [Introdução ao Delta Lake + Apache Spark](https://www.youtube.com/watch?v=V3JO6Zcn3Aw)<br>
 [Como sair do ZERO no DELTA LAKE e PYSPARK em apenas 1H](https://www.youtube.com/watch?v=eOrWEsZIfKU)<br>
 [Big Data na prática: como construir um Data Lake para análise de dados](https://www.youtube.com/watch?v=tksVxHYO_kg) <br>
