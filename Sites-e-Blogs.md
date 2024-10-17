@@ -1,6 +1,7 @@
 
 **Sites e Blogs**
 
+[Data Science Academy](https://www.datascienceacademy.com.br/home) - Escola Top<br>
 [Jornada De Dados](https://www.youtube.com/@JornadaDeDados) - [[Vários projetos]]<br>
 [Cursos de Enganharia Udemy - Professor Ninj](https://www.udemy.com/user/grimaldo-lopes-de-oliveira/) - [[TOP]] <br>
 [Academia de Engenharia de Dados](https://engenhariadedadosacademy.com/) - [[TOP]] <br>
