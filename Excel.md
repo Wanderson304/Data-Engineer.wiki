@@ -12,28 +12,6 @@
 [Leandro Alves](https://www.youtube.com/user/GuruDoExcel/playlists) <br>
 [Karen Abecia](https://www.youtube.com/channel/UC32sdzk729lRo16PutQhZ4g) - Dashboard<br>
 
-**Cursos de Dash**
-
-[Mini-curso de Dashboard Parte 1](https://www.youtube.com/watch?v=tnep48b_v0g&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=10) <br>
-[Mini-curso de Dashboard Parte 2](https://www.youtube.com/watch?v=33TGHx9AttY&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=15) <br>
-[Mini-curso de Dashboard Parte 3](https://www.youtube.com/watch?v=5HReTIdgI4Q&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=17) <br>
-[Gráfico e Dashboard](https://www.youtube.com/watch?v=km9ZMIrdruM&list=PL6qGoGo_993-h9caRuT7qJnFbL_klzH1a) <br>
-[Mini-curso de Dashboard com Segmentação de Dados](https://www.youtube.com/watch?v=VEWpUpNG0zg&t=38s) <br>
-[DASHBOARD no Excel com Tabela Dinâmica e Segmentação de Dados](https://www.youtube.com/watch?v=p2SkztHD7KU) <br>
-[Gráficos e Tabela Dinamicas](https://www.youtube.com/watch?v=ktbbUxbj4i0&list=PLV-9aagMq_krAGwFVokKTfghIiA6FzHDh) <br>
-[Caixa de combinação](https://www.youtube.com/watch?v=YNaz7SW09O4) <br>
-[Criando Gráfico com caixa de combinação](https://www.youtube.com/watch?v=KsdjdJn9a6w) <br>
-[Curso de Excel Construindo Dashboards Profissionais](https://www.udemy.com/course/curso-de-excel-construindo-dashboards/) <br>
-[Gráficos Gerenciais no Excel - com Fabio Baldini](https://www.youtube.com/watch?v=mOQSksE43z0&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=4) <br>
-[Dashboards no Excel: Esqueça os Gráficos de Pizza!](https://www.youtube.com/watch?v=vtycHnG5fsY&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=9)<br>
-[CRIE UM DASHBOARD DE VENDAS NO EXCEL PASSO A PASSO](https://www.youtube.com/watch?v=r9jtrngc4wE&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=17)<br>
-[GRÁFICO QUE MUDA DE COR AUTOMATICAMENTE PASSO A PASSO](https://www.youtube.com/watch?v=FA_D8WQ7xik&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=27) <br>
-[Aula - Dashboard com letreiro digital - com Karen Abecia e Luis Gustavo](https://www.youtube.com/watch?v=n25jy7EolrE&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=31) <br>
-
-**Modelos de Dash**
-
-[Modelos 1](https://www.guiadoexcel.com.br/dashboard-de-vendas-excel/) <br>
-
 
 
 **Self-Service BI no Excel**
