@@ -4,26 +4,18 @@
 
 **Self-Service BI no Excel**
 
-[Venda x Meta 1](https://www.youtube.com/watch?v=MRI-8DZCNoU&list=PLV-9aagMq_kqY48k0duPCFvqJfJgiSev9) <br>
-[Venda x Meta 2](https://www.youtube.com/watch?v=jUCLGLJW2WQ&list=PLV-9aagMq_kqY48k0duPCFvqJfJgiSev9&index=2) <br>
-[Transformação de Dados no Excel](https://www.youtube.com/watch?v=freWt9p9ilw&list=PLV-9aagMq_kqY48k0duPCFvqJfJgiSev9&index=3) <br>
+
 
 **Tabelas Dinâmicas**
 
-[Curso Intermediário](https://www.youtube.com/watch?v=RTVxBAqtLe4&list=PLFrOHFfTBQXj3w60j-skl6VXZMmWN41xA) <br>
-[Por quê a Segmentação de dados nem sempre é a melhor opção](https://www.youtube.com/watch?v=-aKWqCexs0A&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&pbjreload=10) <br>
-[O que nunca te contaram sobre tabela dinâmica no Excel Parte 1](https://www.youtube.com/watch?v=gpZ2c19tvxM&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=2) <br>
-[O que nunca te contaram sobre tabela dinâmica no Excel Parte 2](https://www.youtube.com/watch?v=n2KNxOeGNdg&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=3) <br>
 
 **Formulas e Funções**<br>
 
-[Curso Fórmulas e Funções](https://www.youtube.com/watch?v=au3JnEpcdRk&list=PL6qGoGo_993-fiyeH1wGV0kNsZWmUHBNR) <br>
+
 
 **Funções importantes**
 
-[PROCH, PROCHV, INDICE E CORRESP](https://www.youtube.com/watch?v=OLv5vZ_4n1Q&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=6) <br>
-[Caixa de combinação e PROCV](https://www.youtube.com/watch?v=hPtxrLfyysI) <br>
-[DESLOC](https://www.youtube.com/watch?v=KXSBjTJNGjA) <br>
+
 
 **VBA**
 
@@ -37,8 +29,7 @@
 
 **Call Center**
 
-[Curso Planejamento Call Center](https://www.youtube.com/watch?v=pJ233B2_iHM&list=PLzEHVlj-ADZApD7OuDCMTsLob8X2OVjay) <br>
-[Calculo de Porcentagem de comissão](https://www.youtube.com/watch?v=PZXeHdzRlcQ&list=PLFrOHFfTBQXj3w60j-skl6VXZMmWN41xA&index=12) <br>
+
 
 
 
