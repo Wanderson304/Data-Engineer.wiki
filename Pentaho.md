@@ -13,7 +13,7 @@
 1.1 - [Treinamento ETL - Pentaho](https://www.youtube.com/watch?v=GxqOuZjwTkU&list=PLFVsvpCNEKjfhUIO_emVDN3e9_x8p77up) - OK <br>
 1.1 - [Curso de Integração de dados com Pentaho #1 - Revendo os conceitos](https://www.youtube.com/watch?v=9jtbygz9oyU&list=PLFVsvpCNEKjcHKLzep19KVPsUB_nUZcKt) - OK<br>
 1.2 - [Mine Curso Pentaho para Analista de Dados](https://www.youtube.com/watch?v=178e49-2MW8&list=PLqsTX_XreSqOkZGUKGTP7aZCF0mGlgCpu) - OK<br>
-1.0 - [Tudo que você precisa saber sobre o Pentaho Server - PentahoCamp](https://www.youtube.com/watch?v=dPhwwp-FkIM&list=PLkGYYmUF4yS-lBexD6yKRQNAPX0wGsYWu) - ...<br>
+1.0 - [Tudo que você precisa saber sobre o Pentaho Server - PentahoCamp](https://www.youtube.com/watch?v=dPhwwp-FkIM&list=PLkGYYmUF4yS-lBexD6yKRQNAPX0wGsYWu) - 00:20:00 <br>
 1.0 - [DW + ETL + Pentaho](https://www.youtube.com/watch?v=OnkZxHm8E_w&list=PLxm8nHbKxiP2d2x7eCZbRSnRpX-rc9RCQ) <br>
 1.0 - [Pentaho Data Integration - ETL Essencial ](https://www.udemy.com/course/curso-pentaho-data-integration-pdi-kettle-bi-etl-essencial/) <br>
 
