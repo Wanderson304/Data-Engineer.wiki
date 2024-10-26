@@ -2,6 +2,7 @@
 
 [Projeto de Engenharia de Dados do Início ao Fim do ZERO](https://www.youtube.com/watch?v=viKANCDhOqo&list=PLjofrX8yPdUQl_Z5w6gM0yet_3XGPSqjV) <br>
 [Construindo Pipelines de Dados no Databricks com Workflows](https://www.youtube.com/watch?v=osiRC0sikJk) <br>
+[ETL Descomplicado: Crie um processo de Extração, Transformação e Carga com Azure e Spark Databricks!](https://www.youtube.com/watch?v=MfR_9UznKQg) <br>
 
 [Bootcamp Aberto - Modern Data Stack com SQL - Parte 1 de 3](https://www.youtube.com/watch?v=lhMIMrEj_4Q) <br>
 [Bootcamp Aberto - Modern Data Stack com SQL - Parte 2 de 3](https://www.youtube.com/watch?v=WG96Z7uGTHg) <br>
