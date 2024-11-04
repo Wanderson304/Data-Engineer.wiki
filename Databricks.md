@@ -6,7 +6,6 @@
 
 Associado a [Microsoft Fabric](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/Microsoft-Fabric) <br>
 
-[Introdução ao Microsoft Fabric: Conheça a Plataforma e suas possibilidades](https://www.youtube.com/watch?v=up1CdJX5SrM) <br>
 [Projeto em SQL - Como analisar vendas de notebooks usando SQL](https://www.youtube.com/watch?v=ci3ldv3zd_I) <br>
 [Databricks Developer SQL e Python](https://www.youtube.com/playlist?list=PL_b3PX9XGVYOdTZnKmR11IrZxYUKVN5SY) <br>
 [Como sair do ZERO no DATABRICKS - ETL com Data Lakehouse](https://www.youtube.com/watch?v=ywvtrqHcmEw) <br>
