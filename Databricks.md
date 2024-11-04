@@ -4,7 +4,7 @@
 [Doc Databricks Azure - Técnica](https://learn.microsoft.com/en-us/azure/databricks/introduction/) <br>
 [Conta gratuita Databricks](https://community.cloud.databricks.com/login.html?tuuid=65415c70-d0ff-4f53-8b21-6a7d2dbfde69) - [[TOP]] <br>
 
-Associado a [Microsoft Fabric](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/Microsoft-Fabric) <br>
+Associado a [Microsoft Fabric](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/01-%E2%80%90-Administra%C3%A7%C3%A3o-Microsoft-Fabric) <br>
 
 [Projeto em SQL - Como analisar vendas de notebooks usando SQL](https://www.youtube.com/watch?v=ci3ldv3zd_I) <br>
 [Databricks Developer SQL e Python](https://www.youtube.com/playlist?list=PL_b3PX9XGVYOdTZnKmR11IrZxYUKVN5SY) <br>
