@@ -15,3 +15,7 @@ Associado a [Microsoft Fabric](https://github.com/Wanderson304/BI-Plataforma-Mic
 
 [APACHE KAFKA e Databricks: Streaming e Processamento](https://www.udemy.com/course/apache-kafka-e-databricks-streaming-e-processamento/?couponCode=KEEPLEARNING) <br>
 [Databricks 0 a 100 - [0]](https://www.youtube.com/watch?v=E-iIV3iZKbo&list=PLy2IJsqpHpt5sivHwWQ_N950WvvtREHrh) <br>
+
+*Outros**
+
+[Portal Databricks gratuito](https://community.cloud.databricks.com/login.html?tuuid=fa2e0059-b1ba-4004-91f3-60a8e417626d) <br>
