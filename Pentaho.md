@@ -58,6 +58,7 @@ Vá para Formação [Intermediários II - Processamento de Dados](https://github
 [Como fazer laço de repetição (FOR / FOREACH) no Pentaho Data Integration](https://www.youtube.com/watch?v=RiicxyvLDUc) <br>
 [TUDO SOBRE VARIÁVEIS NO PENTAHO DATA INTEGRATION - CHORAPDI](https://www.youtube.com/watch?v=qQ3HX4opAzI) <br>
 [[Passo a passo] Como usar variáveis no Pentaho Data Integration](https://www.youtube.com/watch?v=5pt5eKnzMes) <br>
+[trim UPcase e separar](https://www.youtube.com/watch?v=SpqS8rZxhQ8&list=PLxm8nHbKxiP2d2x7eCZbRSnRpX-rc9RCQ&index=5) <br>
 
 _Instalação e configuração Pentaho 6.1 ou 8.1_
 
