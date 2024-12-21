@@ -1,5 +1,7 @@
 **Apache Airflow**
 
+[Usado para Pipelaine de Dados](https://www.youtube.com/watch?v=aYLmKbxXcls) <br>
+
 [Doc Apache Airflow](https://airflow.apache.org/docs/apache-airflow/stable/) <br>
 [Doc Administration and Deployment](https://airflow.apache.org/docs/apache-airflow/stable/administration-and-deployment/index.html#) <br>
 [Doc Scheduler](https://airflow.apache.org/docs/apache-airflow/stable/administration-and-deployment/scheduler.html) <br>
