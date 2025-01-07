@@ -13,4 +13,5 @@
 **Recursos**
 
 [Ciência e dados](http://www.cienciaedados.com/) <br>
-[Gerador de Dados](https://geradornv.com.br/) <br>
+[Gerador de Dados](https://geradornv.com.br/) - [[TOP]]<br>
+[7 melhores sites para encontrar datasets para projetos de Data Science](https://paulovasconcellos.com.br/os-7-melhores-sites-para-encontrar-datasets-para-projetos-de-data-science-8a53c3b48329) - [[TOP]] <br>
