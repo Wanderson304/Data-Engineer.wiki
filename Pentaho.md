@@ -14,8 +14,8 @@
 1.1 - [Curso de Integração de dados com Pentaho #1 - Revendo os conceitos](https://www.youtube.com/watch?v=9jtbygz9oyU&list=PLFVsvpCNEKjcHKLzep19KVPsUB_nUZcKt) - OK<br>
 1.2 - [Mine Curso Pentaho para Analista de Dados](https://www.youtube.com/watch?v=178e49-2MW8&list=PLqsTX_XreSqOkZGUKGTP7aZCF0mGlgCpu) - OK<br>
 1.0 - [Tudo que você precisa saber sobre o Pentaho Server - PentahoCamp](https://www.youtube.com/watch?v=dPhwwp-FkIM&list=PLkGYYmUF4yS-lBexD6yKRQNAPX0wGsYWu) - OK<br>
-1.0 - [DW + ETL + Pentaho](https://www.youtube.com/watch?v=OnkZxHm8E_w&list=PLxm8nHbKxiP2d2x7eCZbRSnRpX-rc9RCQ) - Aula 08 - ... <br>
-1.0 - [Pentaho Data Integration - ETL Essencial ](https://www.udemy.com/course/curso-pentaho-data-integration-pdi-kettle-bi-etl-essencial/) <br>
+1.0 - [DW + ETL + Pentaho](https://www.youtube.com/watch?v=OnkZxHm8E_w&list=PLxm8nHbKxiP2d2x7eCZbRSnRpX-rc9RCQ) - OK<br>
+1.0 - [Pentaho Data Integration - ETL Essencial ](https://www.udemy.com/course/curso-pentaho-data-integration-pdi-kettle-bi-etl-essencial/) - ... <br>
 
 
 1.0 - [CURSO DE BI COM PENTAHO (BUSINESS INTELLIGENCE)](https://www.youtube.com/watch?v=178e49-2MW8&list=PLqsTX_XreSqOkZGUKGTP7aZCF0mGlgCpu) <br>
@@ -59,7 +59,7 @@ Vá para Formação [Intermediários II - Processamento de Dados](https://github
 [TUDO SOBRE VARIÁVEIS NO PENTAHO DATA INTEGRATION - CHORAPDI](https://www.youtube.com/watch?v=qQ3HX4opAzI) <br>
 [[Passo a passo] Como usar variáveis no Pentaho Data Integration](https://www.youtube.com/watch?v=5pt5eKnzMes) <br>
 [trim UPcase e separar](https://www.youtube.com/watch?v=SpqS8rZxhQ8&list=PLxm8nHbKxiP2d2x7eCZbRSnRpX-rc9RCQ&index=5) <br>
-
+[Pentaho - Confirmando JOBs com API do Telegram](https://www.youtube.com/watch?v=sO0VRZM_12Y&t=207s) <br>
 _Instalação e configuração Pentaho 6.1 ou 8.1_
 
 Passo 0:
