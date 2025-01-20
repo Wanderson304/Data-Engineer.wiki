@@ -60,6 +60,7 @@ Vá para Formação [Intermediários II - Processamento de Dados](https://github
 [[Passo a passo] Como usar variáveis no Pentaho Data Integration](https://www.youtube.com/watch?v=5pt5eKnzMes) <br>
 [trim UPcase e separar](https://www.youtube.com/watch?v=SpqS8rZxhQ8&list=PLxm8nHbKxiP2d2x7eCZbRSnRpX-rc9RCQ&index=5) <br>
 [Pentaho - Confirmando JOBs com API do Telegram](https://www.youtube.com/watch?v=sO0VRZM_12Y&t=207s) <br>
+
 _Instalação e configuração Pentaho 6.1 ou 8.1_
 
 Passo 0:
