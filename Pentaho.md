@@ -29,6 +29,12 @@
 
 Vá para Formação [Intermediários II - Processamento de Dados](https://github.com/Wanderson304/Data-Engineer/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 
+
+**Gatilhos e Agendamentos**
+
+[Pentaho - Agendamento de Job](https://www.youtube.com/watch?v=C7BDIyo6hHQ) <br>
+[Agendamento de um JOB do Pentaho Data Integration](https://www.youtube.com/watch?v=zuBXhgNr94k) <br>
+
 **Outros**
 
 [Curso completo de Pentaho - spoon](https://www.youtube.com/playlist?list=PLPgjON4ZM0JBdxxDUAfCS84X79e_2CLNQ) - [[Várias funções]]<br>
@@ -37,8 +43,6 @@ Vá para Formação [Intermediários II - Processamento de Dados](https://github
 [Curso completo Pentaho - Espanhol](https://www.youtube.com/watch?v=o7If1a-gkyI&list=PLPgjON4ZM0JBdxxDUAfCS84X79e_2CLNQ) <br>
 [Como criar uma arquitetura de BI utilizando o Pentaho](https://www.youtube.com/watch?v=emf8tpGypMo) <br>
 [Criando Conexão com SQL Server no Pentaho Data Integration](https://3brs.com.br/2020/12/18/criando-conexao-com-sql-server-no-pentaho-data-integration/) <br>
-[**Pentaho – Enviar E-mails - Server GMAIL**](https://managebi.com/2021/03/15/pentaho-enviando-e-mails/) <br>
-[**Pentaho – Enviar E-mails - Server Office 365/Outlook**](https://cursos.alura.com.br/forum/topico-como-configuro-o-step-mail-corretamente-169488) <br>
 [Como criar conexao do PDI com postgresql](https://www.youtube.com/watch?v=KRrkAqLXJak) - [[TOP]] <br>
 [Pentaho Kettle Spoon - Aula 002 - Usando Java e Javascript step](https://www.youtube.com/watch?v=KMx-mkB2338) [[TOP]] <br>
 [Criando fake api REST com json-server e nodejs para testes](https://www.youtube.com/watch?v=MerUfBFmO78&t=100s) <br>
@@ -49,8 +53,9 @@ Vá para Formação [Intermediários II - Processamento de Dados](https://github
 [Buscando dados de uma API usando o PDI](https://www.youtube.com/watch?v=hTRlEnOav4o) - [[TOP]]<br>
 [Como inserir dados de um arquivo excel para um database com o pentaho com tabela existente](https://www.youtube.com/watch?v=mJRlPyRNvo4) - [[TOP]]<br>
 [ETL | CONSUMINDO DADOS DE UMA API REST COM PENTAHO DATA INTEGRATION (PDI)](https://www.youtube.com/watch?v=gs-VtcCAIDU) - [[TOP]]<br>
-[Pentaho - Agendamento de Job](https://www.youtube.com/watch?v=C7BDIyo6hHQ) <br>
 [Enviando e-mail pelo Pentaho](https://www.youtube.com/watch?v=_dlbiDyiM-k) <br>
+[**Enviar E-mails - Server GMAIL**](https://managebi.com/2021/03/15/pentaho-enviando-e-mails/) <br>
+[**Enviar E-mails - Server Office 365/Outlook**](https://cursos.alura.com.br/forum/topico-como-configuro-o-step-mail-corretamente-169488) <br>
 [ENVIAR E-MAIL PERSONALIZADO COM PDI - ChoraPDI - Parte 1](https://www.youtube.com/watch?v=-B2hqAWWJ5Q) - [[TOP]]<br>
 [ENVIAR E-MAIL PERSONALIZADO COM PDI - ChoraPDI - Parte 2](https://www.youtube.com/watch?v=e-UGnWKb4TU) - [[TOP]]<br>
 [ENVIAR MENSAGENS AUTOMÁTICAS NO WHATSAPP](https://www.youtube.com/watch?v=0TOuYxF2WQQ) - [[TOP]]<br>
