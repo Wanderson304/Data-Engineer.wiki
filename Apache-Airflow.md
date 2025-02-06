@@ -23,6 +23,7 @@
 [Trabalhando com Apache Airflow no Kubernetes](https://www.youtube.com/watch?v=_teX-jw55Y0) <br>
 [WORKSHOP: Desenvolvendo Pipelines de Dados Modernos com Apache Airflo](https://www.youtube.com/watch?v=6OmAx0BkRGQ&list=PL6X1uOqoBPc3DLh3nTBdVQ5htzT3B7mMq) <br>
 [Especialização em Engenharia de Dados com Apache Airflow](https://engenhariadedadosacademy.com/specialization/airflow/?utm_source=PLATAFORMA&utm_medium=BANNER&utm_content=CURSEDUCA&utm_campaign=ESP04_AIRFLOW&utm_term=AIRFLOW) <br>
+[DevLive - Subindo o Airflow via Docker](https://www.youtube.com/watch?v=struRLri9O4) <br>
 
 **Séries**
 
