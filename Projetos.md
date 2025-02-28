@@ -16,6 +16,7 @@
 [ETL com os Dados da ZAP Imóveis utilizando Databricks e Azure DataLake Gen 1](https://www.youtube.com/watch?v=3DuV53on58g&t=86s) <br>
 [Como fazer uma carga full de um Data Warehouse (DW) usando o Pentaho Data Integrator (PDI)](https://www.youtube.com/watch?v=Lq2eY7z2SuE) <br>
 [Extração de API Coin Base - Projeto completo de ETL com Python na Cloud Open Source, 100% gratuito](https://www.youtube.com/watch?v=xvCwZ73muV8) - [[TOP]]  <br>
+[DevLive - Criando a nossa paginação por datas - Omie API](https://www.youtube.com/watch?v=ydAKC0KvkF4) <br>
 
 []() <br>
 []() <br>
